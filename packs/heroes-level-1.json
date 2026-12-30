@@ -1,0 +1,50 @@
+[
+  {
+    "id": "heroes-l1-001",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 1,
+    "question": "Which hero had to complete twelve difficult tasks called labours?",
+    "options": [
+      "Perseus",
+      "Odysseus",
+      "Achilles",
+      "Heracles"
+    ],
+    "answer": "Heracles",
+    "explanation": "Heracles is better known by his Roman name, Hercules.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-002",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 1,
+    "question": "The Greeks hid inside a giant wooden horse to get into which city?",
+    "options": [
+      "Corinth",
+      "Sparta",
+      "Thebes",
+      "Troy"
+    ],
+    "answer": "Troy",
+    "explanation": "The Trojans pulled the horse inside their walls, and the soldiers crept out at night.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-003",
+    "subject": "heroes",
+    "topic": "achilles",
+    "level": 1,
+    "question": "Which part of Achilles' body was his weak spot?",
+    "options": [
+      "His heel",
+      "His neck",
+      "His knee",
+      "His elbow"
+    ],
+    "answer": "His heel",
+    "explanation": "His mother held him by the heel when she dipped him in a magical river.",
+    "checkBy": null
+  }
+]

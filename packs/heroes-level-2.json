@@ -1,0 +1,34 @@
+[
+  {
+    "id": "heroes-l2-001",
+    "subject": "heroes",
+    "topic": "perseus",
+    "level": 2,
+    "question": "Which hero cut off Medusa's head?",
+    "options": [
+      "Bellerophon",
+      "Jason",
+      "Perseus",
+      "Theseus"
+    ],
+    "answer": "Perseus",
+    "explanation": "Perseus looked at her reflection in his shield so he wasn't turned to stone.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-002",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 2,
+    "question": "What was the name of the ship Jason sailed to find the Golden Fleece?",
+    "options": [
+      "Odyssey",
+      "Atlas",
+      "Apollo",
+      "Argo"
+    ],
+    "answer": "Argo",
+    "explanation": "Jason's crew were called the Argonauts after the ship.",
+    "checkBy": null
+  }
+]

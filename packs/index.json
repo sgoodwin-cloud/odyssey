@@ -1,0 +1,107 @@
+[
+  {
+    "file": "gods-level-1.json",
+    "subject": "gods",
+    "group": "myth",
+    "level": 1,
+    "count": 8
+  },
+  {
+    "file": "gods-level-2.json",
+    "subject": "gods",
+    "group": "myth",
+    "level": 2,
+    "count": 4
+  },
+  {
+    "file": "gods-level-3.json",
+    "subject": "gods",
+    "group": "myth",
+    "level": 3,
+    "count": 7
+  },
+  {
+    "file": "monsters-level-1.json",
+    "subject": "monsters",
+    "group": "myth",
+    "level": 1,
+    "count": 4
+  },
+  {
+    "file": "monsters-level-2.json",
+    "subject": "monsters",
+    "group": "myth",
+    "level": 2,
+    "count": 3
+  },
+  {
+    "file": "monsters-level-3.json",
+    "subject": "monsters",
+    "group": "myth",
+    "level": 3,
+    "count": 2
+  },
+  {
+    "file": "heroes-level-1.json",
+    "subject": "heroes",
+    "group": "myth",
+    "level": 1,
+    "count": 3
+  },
+  {
+    "file": "heroes-level-2.json",
+    "subject": "heroes",
+    "group": "myth",
+    "level": 2,
+    "count": 2
+  },
+  {
+    "file": "heroes-level-3.json",
+    "subject": "heroes",
+    "group": "myth",
+    "level": 3,
+    "count": 4
+  },
+  {
+    "file": "tales-level-1.json",
+    "subject": "tales",
+    "group": "myth",
+    "level": 1,
+    "count": 2
+  },
+  {
+    "file": "tales-level-2.json",
+    "subject": "tales",
+    "group": "myth",
+    "level": 2,
+    "count": 8
+  },
+  {
+    "file": "tales-level-3.json",
+    "subject": "tales",
+    "group": "myth",
+    "level": 3,
+    "count": 3
+  },
+  {
+    "file": "space-level-1.json",
+    "subject": "space",
+    "group": "space",
+    "level": 1,
+    "count": 10
+  },
+  {
+    "file": "space-level-2.json",
+    "subject": "space",
+    "group": "space",
+    "level": 2,
+    "count": 10
+  },
+  {
+    "file": "space-level-3.json",
+    "subject": "space",
+    "group": "space",
+    "level": 3,
+    "count": 10
+  }
+]

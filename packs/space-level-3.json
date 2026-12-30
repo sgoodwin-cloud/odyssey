@@ -1,0 +1,162 @@
+[
+  {
+    "id": "space-l3-001",
+    "subject": "space",
+    "topic": "light",
+    "level": 3,
+    "question": "About how long does light from the Sun take to reach the Earth?",
+    "options": [
+      "8 minutes",
+      "8 seconds",
+      "8 days",
+      "8 hours"
+    ],
+    "answer": "8 minutes",
+    "explanation": "The Sun is about 150 million kilometres away, so even light needs just over 8 minutes to get here.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-002",
+    "subject": "space",
+    "topic": "moons",
+    "level": 3,
+    "question": "Titan is the largest moon of which planet?",
+    "options": [
+      "Jupiter",
+      "Saturn",
+      "Neptune",
+      "Mars"
+    ],
+    "answer": "Saturn",
+    "explanation": "Titan is even bigger than the planet Mercury. It's named after the Titans, the gods who ruled before Zeus.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-003",
+    "subject": "space",
+    "topic": "eclipses",
+    "level": 3,
+    "question": "What happens during a solar eclipse?",
+    "options": [
+      "The Earth blocks the Moon's light",
+      "The Moon blocks the Sun's light",
+      "Thick clouds hide the Sun",
+      "The Sun cools down for a few minutes"
+    ],
+    "answer": "The Moon blocks the Sun's light",
+    "explanation": "The Moon passes between the Earth and the Sun, and its shadow falls on part of the Earth.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-004",
+    "subject": "space",
+    "topic": "sun",
+    "level": 3,
+    "question": "Which gas is the Sun mostly made of?",
+    "options": [
+      "Carbon dioxide",
+      "Nitrogen",
+      "Oxygen",
+      "Hydrogen"
+    ],
+    "answer": "Hydrogen",
+    "explanation": "Deep inside the Sun, hydrogen is turned into another gas called helium. That gives out heat and light.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-005",
+    "subject": "space",
+    "topic": "venus",
+    "level": 3,
+    "question": "Which planet has a day that is longer than its year?",
+    "options": [
+      "Neptune",
+      "Mars",
+      "Venus",
+      "Saturn"
+    ],
+    "answer": "Venus",
+    "explanation": "Venus takes about 243 Earth days to spin round once, but only 225 to go around the Sun.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-006",
+    "subject": "space",
+    "topic": "jupiter",
+    "level": 3,
+    "question": "Which planet spins the fastest, with a day of only about 10 hours?",
+    "options": [
+      "Jupiter",
+      "Mercury",
+      "Earth",
+      "Mars"
+    ],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is the biggest planet but has the shortest day. It spins so fast that it bulges in the middle.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-007",
+    "subject": "space",
+    "topic": "saturn",
+    "level": 3,
+    "question": "Which planet is so light for its size that it would float in a giant bath of water?",
+    "options": [
+      "Earth",
+      "Mercury",
+      "Saturn",
+      "Venus"
+    ],
+    "answer": "Saturn",
+    "explanation": "Saturn is made mostly of very light gases. You'd need an enormous bath to test it!",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-008",
+    "subject": "space",
+    "topic": "moons",
+    "level": 3,
+    "question": "What is the biggest moon in the solar system?",
+    "options": [
+      "Europa",
+      "Titan",
+      "The Earth's Moon",
+      "Ganymede"
+    ],
+    "answer": "Ganymede",
+    "explanation": "Ganymede goes around Jupiter, and Titan is a close second. In the myths, Ganymede was cupbearer to Zeus.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-009",
+    "subject": "space",
+    "topic": "moons",
+    "level": 3,
+    "question": "Mars has two small moons. What are they called?",
+    "options": [
+      "Romulus and Remus",
+      "Phobos and Deimos",
+      "Apollo and Artemis",
+      "Castor and Pollux"
+    ],
+    "answer": "Phobos and Deimos",
+    "explanation": "They're named after the sons of Ares, the Greek god of war. Their names mean 'fear' and 'terror'.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l3-010",
+    "subject": "space",
+    "topic": "uranus",
+    "level": 3,
+    "question": "Which planet is named after a Greek god instead of a Roman one?",
+    "options": [
+      "Neptune",
+      "Uranus",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer": "Uranus",
+    "explanation": "Uranus was the Greek god of the sky and the grandfather of Zeus.",
+    "checkBy": null
+  }
+]

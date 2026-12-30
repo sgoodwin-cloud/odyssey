@@ -1,0 +1,130 @@
+[
+  {
+    "id": "tales-l2-001",
+    "subject": "tales",
+    "topic": "prometheus",
+    "level": 2,
+    "question": "Who stole fire from the gods and gave it to humans?",
+    "options": [
+      "Epimetheus",
+      "Atlas",
+      "Cronus",
+      "Prometheus"
+    ],
+    "answer": "Prometheus",
+    "explanation": "Zeus punished Prometheus by chaining him to a rock.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-002",
+    "subject": "tales",
+    "topic": "orpheus",
+    "level": 2,
+    "question": "Which musical instrument did Orpheus play?",
+    "options": [
+      "Drum",
+      "Lyre",
+      "Trumpet",
+      "Flute"
+    ],
+    "answer": "Lyre",
+    "explanation": "A lyre is like a small harp. His music could charm animals.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-003",
+    "subject": "tales",
+    "topic": "atlas",
+    "level": 2,
+    "question": "Which Titan was punished by having to hold up the sky?",
+    "options": [
+      "Oceanus",
+      "Atlas",
+      "Cronus",
+      "Prometheus"
+    ],
+    "answer": "Atlas",
+    "explanation": "Books of maps are called atlases, a name linked to him.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-004",
+    "subject": "tales",
+    "topic": "arachne",
+    "level": 2,
+    "question": "Athena turned a boastful weaver called Arachne into what?",
+    "options": [
+      "A silkworm",
+      "A moth",
+      "A snake",
+      "A spider"
+    ],
+    "answer": "A spider",
+    "explanation": "This is why the scientific word for spiders and their relatives is 'arachnids'.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-005",
+    "subject": "tales",
+    "topic": "narcissus",
+    "level": 2,
+    "question": "What did Narcissus fall in love with?",
+    "options": [
+      "His own reflection",
+      "A marble statue",
+      "A river nymph",
+      "A painting of a queen"
+    ],
+    "answer": "His own reflection",
+    "explanation": "He couldn't stop gazing into a pool. The narcissus flower is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-006",
+    "subject": "tales",
+    "topic": "underworld",
+    "level": 2,
+    "question": "What was the name of the famous river in the Underworld?",
+    "options": [
+      "Nile",
+      "Tiber",
+      "Styx",
+      "Danube"
+    ],
+    "answer": "Styx",
+    "explanation": "A ferryman called Charon carried souls across the water.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-007",
+    "subject": "tales",
+    "topic": "sisyphus",
+    "level": 2,
+    "question": "What was Sisyphus forced to do forever in the Underworld?",
+    "options": [
+      "Build a wall around a city",
+      "Row a boat across a dark lake",
+      "Push a boulder up a hill",
+      "Count every grain of sand"
+    ],
+    "answer": "Push a boulder up a hill",
+    "explanation": "Every time he got near the top, the boulder rolled back down and he had to start again.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-008",
+    "subject": "tales",
+    "topic": "echo",
+    "level": 2,
+    "question": "What was the nymph Echo cursed to do?",
+    "options": [
+      "Repeat other people's words",
+      "Sleep for a hundred years",
+      "Dance until the Sun went down",
+      "Tell the truth to every stranger"
+    ],
+    "answer": "Repeat other people's words",
+    "explanation": "Hera cursed her so she could only repeat the last words she heard. That's where we get the word 'echo'.",
+    "checkBy": null
+  }
+]

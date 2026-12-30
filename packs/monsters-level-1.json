@@ -1,0 +1,66 @@
+[
+  {
+    "id": "monsters-l1-001",
+    "subject": "monsters",
+    "topic": "medusa",
+    "level": 1,
+    "question": "Medusa had what on her head instead of hair?",
+    "options": [
+      "Feathers",
+      "Flames",
+      "Snakes",
+      "Worms"
+    ],
+    "answer": "Snakes",
+    "explanation": "Anyone who looked Medusa in the eye was turned to stone.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-002",
+    "subject": "monsters",
+    "topic": "minotaur",
+    "level": 1,
+    "question": "The Minotaur was half man and half what?",
+    "options": [
+      "Horse",
+      "Bull",
+      "Goat",
+      "Lion"
+    ],
+    "answer": "Bull",
+    "explanation": "The Minotaur lived in a maze called the Labyrinth, where the hero Theseus defeated it.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-003",
+    "subject": "monsters",
+    "topic": "pegasus",
+    "level": 1,
+    "question": "What was the name of the famous winged horse?",
+    "options": [
+      "Chiron",
+      "Arion",
+      "Bucephalus",
+      "Pegasus"
+    ],
+    "answer": "Pegasus",
+    "explanation": "Pegasus sprang from Medusa when Perseus cut off her head.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-004",
+    "subject": "monsters",
+    "topic": "centaurs",
+    "level": 1,
+    "question": "A centaur is half human and half what?",
+    "options": [
+      "Serpent",
+      "Eagle",
+      "Horse",
+      "Goat"
+    ],
+    "answer": "Horse",
+    "explanation": "The wisest centaur was Chiron, who taught heroes such as Achilles.",
+    "checkBy": null
+  }
+]

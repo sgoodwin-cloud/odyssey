@@ -1,0 +1,162 @@
+[
+  {
+    "id": "space-l1-001",
+    "subject": "space",
+    "topic": "sun",
+    "level": 1,
+    "question": "What is at the centre of our solar system?",
+    "options": [
+      "Jupiter",
+      "The Earth",
+      "The Moon",
+      "The Sun"
+    ],
+    "answer": "The Sun",
+    "explanation": "The Sun is a star, and all the planets travel around it.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-002",
+    "subject": "space",
+    "topic": "planets",
+    "level": 1,
+    "question": "How many planets are there in our solar system?",
+    "options": [
+      "Six",
+      "Seven",
+      "Twelve",
+      "Eight"
+    ],
+    "answer": "Eight",
+    "explanation": "Pluto used to be counted as the ninth, but since 2006 it has been called a dwarf planet.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-003",
+    "subject": "space",
+    "topic": "mars",
+    "level": 1,
+    "question": "Which planet is known as the Red Planet?",
+    "options": [
+      "Saturn",
+      "Mars",
+      "Mercury",
+      "Venus"
+    ],
+    "answer": "Mars",
+    "explanation": "Mars looks red because its dusty soil contains rusty iron.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-004",
+    "subject": "space",
+    "topic": "jupiter",
+    "level": 1,
+    "question": "Which is the biggest planet in our solar system?",
+    "options": [
+      "Saturn",
+      "Earth",
+      "Neptune",
+      "Jupiter"
+    ],
+    "answer": "Jupiter",
+    "explanation": "Jupiter is so big that more than 1,000 Earths could fit inside it. It's named after the Roman version of Zeus.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-005",
+    "subject": "space",
+    "topic": "mercury",
+    "level": 1,
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Neptune",
+      "Mercury"
+    ],
+    "answer": "Mercury",
+    "explanation": "Mercury is also the smallest planet. It's named after the Roman version of Hermes, because it moves so quickly.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-006",
+    "subject": "space",
+    "topic": "saturn",
+    "level": 1,
+    "question": "Which planet is famous for its big, bright rings?",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Saturn"
+    ],
+    "answer": "Saturn",
+    "explanation": "Saturn's rings are made of pieces of ice and rock. Some are as small as dust and others are as big as houses.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-007",
+    "subject": "space",
+    "topic": "moon",
+    "level": 1,
+    "question": "What travels around the Earth about once a month?",
+    "options": [
+      "Mars",
+      "The Sun",
+      "The North Star",
+      "The Moon"
+    ],
+    "answer": "The Moon",
+    "explanation": "The Moon takes about 27 days to go once around the Earth.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-008",
+    "subject": "space",
+    "topic": "earth",
+    "level": 1,
+    "question": "About how long does the Earth take to go around the Sun?",
+    "options": [
+      "One year",
+      "One month",
+      "One week",
+      "One day"
+    ],
+    "answer": "One year",
+    "explanation": "It takes about 365 and a quarter days. The extra quarters add up, which is why we have leap years.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-009",
+    "subject": "space",
+    "topic": "earth",
+    "level": 1,
+    "question": "What causes day and night on Earth?",
+    "options": [
+      "The Earth spinning",
+      "Clouds covering the sky",
+      "The Sun going out at night",
+      "The Moon blocking the Sun"
+    ],
+    "answer": "The Earth spinning",
+    "explanation": "The Earth spins around once a day. It's daytime on the side facing the Sun and night on the other side.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l1-010",
+    "subject": "space",
+    "topic": "exploration",
+    "level": 1,
+    "question": "Who was the first person to walk on the Moon?",
+    "options": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Tim Peake"
+    ],
+    "answer": "Neil Armstrong",
+    "explanation": "Neil Armstrong stepped onto the Moon in July 1969. Buzz Aldrin joined him about 20 minutes later.",
+    "checkBy": null
+  }
+]

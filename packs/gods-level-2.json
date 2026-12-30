@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gods-l2-001",
+    "subject": "gods",
+    "topic": "artemis",
+    "level": 2,
+    "question": "Who is the goddess of hunting and the Moon?",
+    "options": [
+      "Aphrodite",
+      "Artemis",
+      "Demeter",
+      "Hestia"
+    ],
+    "answer": "Artemis",
+    "explanation": "Artemis was Apollo's twin sister and was famous for her skill with a bow.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-002",
+    "subject": "gods",
+    "topic": "titans",
+    "level": 2,
+    "question": "Who was the father of Zeus?",
+    "options": [
+      "Uranus",
+      "Cronus",
+      "Hyperion",
+      "Helios"
+    ],
+    "answer": "Cronus",
+    "explanation": "Cronus was a Titan who swallowed his children, but Zeus escaped.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-003",
+    "subject": "gods",
+    "topic": "eros",
+    "level": 2,
+    "question": "Which god of love fired arrows to make people fall for each other?",
+    "options": [
+      "Eros",
+      "Ares",
+      "Helios",
+      "Hypnos"
+    ],
+    "answer": "Eros",
+    "explanation": "The Romans called him Cupid.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-004",
+    "subject": "gods",
+    "topic": "demeter",
+    "level": 2,
+    "question": "Who was the goddess of the harvest?",
+    "options": [
+      "Athena",
+      "Aphrodite",
+      "Demeter",
+      "Hestia"
+    ],
+    "answer": "Demeter",
+    "explanation": "Demeter made the crops grow. She was also Persephone's mother.",
+    "checkBy": null
+  }
+]

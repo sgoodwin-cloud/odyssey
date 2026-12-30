@@ -6,10 +6,11 @@ Each milestone should be usable before the next one starts. Tick items off here 
 
 A working copy of Up the Leagues with everything renamed. Nothing new for the player yet.
 
-- [ ] Copy the code and rename everything, following `PORTING.md`
-- [ ] Remove the football and league parts, and their tests
-- [ ] Convert `QUESTIONS.md` into packs, then delete it so the packs are the only copy
-- [ ] Set up GitHub Pages and the automatic checks
+- [x] Copy the code and rename everything, following `PORTING.md`
+- [x] Remove the football and league parts, and their tests
+- [x] Convert `QUESTIONS.md` into packs, then delete it so the packs are the only copy
+- [x] Set up the automatic checks
+- [ ] Turn on GitHub Pages
 
 **Done when:** all the tests pass, and opening the new app beside Up the Leagues leaves the Up the Leagues progress untouched.
 
@@ -17,6 +18,7 @@ A working copy of Up the Leagues with everything renamed. Nothing new for the pl
 
 One good stop, saved properly.
 
+- [ ] Write 23 more Level 1 questions, so each mythology topic has 10
 - [ ] Greek theme: colours, words, icon and home screen
 - [ ] Name the captain
 - [ ] A full stop, with explanations and laurels
@@ -30,7 +32,7 @@ Until Milestone 2 there is no map, so stops are a set run through the four topic
 
 ## Milestone 2: The first sea
 
-- [ ] Write the other 70 mythology questions for Sea 1
+- [ ] Write the other 47 mythology questions for Sea 1
 - [ ] Map of the Sea of Crete, with eight stops and a choice in each leg
 - [ ] Extra islands for a player short of laurels
 - [ ] The Minotaur

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "gods-l3-001",
+    "subject": "gods",
+    "topic": "hephaestus",
+    "level": 3,
+    "question": "Who was the blacksmith god who made things for the other gods?",
+    "options": [
+      "Ares",
+      "Pan",
+      "Dionysus",
+      "Hephaestus"
+    ],
+    "answer": "Hephaestus",
+    "explanation": "Hephaestus was the god of fire and metalwork.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-002",
+    "subject": "gods",
+    "topic": "athena",
+    "level": 3,
+    "question": "What was special about the way Athena was born?",
+    "options": [
+      "She grew out of an olive tree trunk",
+      "She sprang from Zeus's head",
+      "She rose out of the sea foam",
+      "She hatched from a golden egg"
+    ],
+    "answer": "She sprang from Zeus's head",
+    "explanation": "The story says she came out fully grown and wearing armour.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-003",
+    "subject": "gods",
+    "topic": "hera",
+    "level": 3,
+    "question": "Which bird is the symbol of Hera, queen of the gods?",
+    "options": [
+      "Peacock",
+      "Dove",
+      "Eagle",
+      "Nightingale"
+    ],
+    "answer": "Peacock",
+    "explanation": "The 'eyes' on a peacock's tail were said to come from Argus, Hera's many-eyed watchman.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-004",
+    "subject": "gods",
+    "topic": "dionysus",
+    "level": 3,
+    "question": "Who was the god of wine and parties?",
+    "options": [
+      "Apollo",
+      "Morpheus",
+      "Dionysus",
+      "Pan"
+    ],
+    "answer": "Dionysus",
+    "explanation": "Dionysus was also linked to the theatre.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-005",
+    "subject": "gods",
+    "topic": "iris",
+    "level": 3,
+    "question": "Who was the goddess of the rainbow?",
+    "options": [
+      "Iris",
+      "Selene",
+      "Eos",
+      "Hebe"
+    ],
+    "answer": "Iris",
+    "explanation": "Iris carried messages for the gods. Part of your eye is named after her.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-006",
+    "subject": "gods",
+    "topic": "muses",
+    "level": 3,
+    "question": "How many Muses, the goddesses of the arts, were there?",
+    "options": [
+      "Nine",
+      "Seven",
+      "Twelve",
+      "Three"
+    ],
+    "answer": "Nine",
+    "explanation": "Each Muse came to have her own subject, such as history, dance or comedy. The word 'music' comes from them.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-007",
+    "subject": "gods",
+    "topic": "food-of-the-gods",
+    "level": 3,
+    "question": "What was the food of the gods called?",
+    "options": [
+      "Ambrosia",
+      "Halloumi",
+      "Manna",
+      "Moussaka"
+    ],
+    "answer": "Ambrosia",
+    "explanation": "The gods ate ambrosia and drank nectar, which helped keep them immortal.",
+    "checkBy": null
+  }
+]

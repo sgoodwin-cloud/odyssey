@@ -1,0 +1,130 @@
+[
+  {
+    "id": "gods-l1-001",
+    "subject": "gods",
+    "topic": "zeus",
+    "level": 1,
+    "question": "Who is the king of the Greek gods?",
+    "options": [
+      "Hermes",
+      "Apollo",
+      "Zeus",
+      "Ares"
+    ],
+    "answer": "Zeus",
+    "explanation": "Zeus ruled the gods and controlled the sky. His weapon was the thunderbolt.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-002",
+    "subject": "gods",
+    "topic": "poseidon",
+    "level": 1,
+    "question": "Which god rules the sea and carries a trident?",
+    "options": [
+      "Hades",
+      "Apollo",
+      "Dionysus",
+      "Poseidon"
+    ],
+    "answer": "Poseidon",
+    "explanation": "Poseidon was Zeus's brother. A trident is a spear with three points.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-003",
+    "subject": "gods",
+    "topic": "olympus",
+    "level": 1,
+    "question": "What is the name of the mountain where the gods lived?",
+    "options": [
+      "Mount Everest",
+      "Mount Olympus",
+      "Mount Kilimanjaro",
+      "Mount Etna"
+    ],
+    "answer": "Mount Olympus",
+    "explanation": "Mount Olympus is a real mountain, and the highest in Greece.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-004",
+    "subject": "gods",
+    "topic": "athena",
+    "level": 1,
+    "question": "Which goddess of wisdom has an owl as her symbol?",
+    "options": [
+      "Artemis",
+      "Athena",
+      "Hera",
+      "Aphrodite"
+    ],
+    "answer": "Athena",
+    "explanation": "Athena was the goddess of wisdom. The city of Athens is named after her.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-005",
+    "subject": "gods",
+    "topic": "hermes",
+    "level": 1,
+    "question": "Which messenger of the gods wore winged sandals?",
+    "options": [
+      "Apollo",
+      "Hephaestus",
+      "Hermes",
+      "Ares"
+    ],
+    "answer": "Hermes",
+    "explanation": "Hermes used his winged sandals to fly quickly with messages.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-006",
+    "subject": "gods",
+    "topic": "hades",
+    "level": 1,
+    "question": "Who is the god of the Underworld?",
+    "options": [
+      "Ares",
+      "Poseidon",
+      "Apollo",
+      "Hades"
+    ],
+    "answer": "Hades",
+    "explanation": "Hades ruled the land of the dead. His three-headed dog, Cerberus, guarded the entrance.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-007",
+    "subject": "gods",
+    "topic": "nike",
+    "level": 1,
+    "question": "Which goddess of victory shares her name with a sports brand?",
+    "options": [
+      "Nemesis",
+      "Puma",
+      "Tyche",
+      "Nike"
+    ],
+    "answer": "Nike",
+    "explanation": "Nike was often shown with wings.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-008",
+    "subject": "gods",
+    "topic": "ares",
+    "level": 1,
+    "question": "Who was the Greek god of war?",
+    "options": [
+      "Ares",
+      "Apollo",
+      "Hermes",
+      "Hephaestus"
+    ],
+    "answer": "Ares",
+    "explanation": "The Romans called him Mars, which is where the planet gets its name.",
+    "checkBy": null
+  }
+]

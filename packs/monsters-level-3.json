@@ -1,0 +1,34 @@
+[
+  {
+    "id": "monsters-l3-001",
+    "subject": "monsters",
+    "topic": "cyclops",
+    "level": 3,
+    "question": "What was the name of the one-eyed giant that Odysseus tricked?",
+    "options": [
+      "Antaeus",
+      "Talos",
+      "Typhon",
+      "Polyphemus"
+    ],
+    "answer": "Polyphemus",
+    "explanation": "Polyphemus was a Cyclops. Odysseus told him his name was 'Nobody'.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-002",
+    "subject": "monsters",
+    "topic": "chimera",
+    "level": 3,
+    "question": "The Chimera breathed fire and was part lion, part snake and part what?",
+    "options": [
+      "Goat",
+      "Bear",
+      "Wolf",
+      "Crocodile"
+    ],
+    "answer": "Goat",
+    "explanation": "The hero Bellerophon defeated the Chimera while riding the winged horse Pegasus.",
+    "checkBy": null
+  }
+]

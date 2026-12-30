@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tales-l3-001",
+    "subject": "tales",
+    "topic": "persephone",
+    "level": 3,
+    "question": "Persephone had to spend part of each year in the Underworld after eating the seeds of which fruit?",
+    "options": [
+      "Fig",
+      "Passion fruit",
+      "Pomegranate",
+      "Apple"
+    ],
+    "answer": "Pomegranate",
+    "explanation": "The Greeks used this story to explain winter: her mother Demeter was sad while she was away.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-002",
+    "subject": "tales",
+    "topic": "icarus",
+    "level": 3,
+    "question": "Icarus flew too close to the Sun. Who made his wings?",
+    "options": [
+      "Daedalus",
+      "Minos",
+      "Orpheus",
+      "Hippocrates"
+    ],
+    "answer": "Daedalus",
+    "explanation": "Daedalus was his father, a brilliant inventor. The wax holding the wings together melted.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-003",
+    "subject": "tales",
+    "topic": "daphne",
+    "level": 3,
+    "question": "The nymph Daphne was turned into what to escape from Apollo?",
+    "options": [
+      "A bright star",
+      "A white swan",
+      "A mountain spring",
+      "A laurel tree"
+    ],
+    "answer": "A laurel tree",
+    "explanation": "Apollo wore laurel leaves afterwards to remember her. Laurel wreaths became a prize for winners.",
+    "checkBy": null
+  }
+]
