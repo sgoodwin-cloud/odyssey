@@ -30,5 +30,139 @@
     "answer": "They turned to gold",
     "explanation": "Even his food turned to gold, so he soon wished he could undo it.",
     "checkBy": null
+  },
+  {
+    "id": "tales-l1-003",
+    "subject": "tales",
+    "topic": "icarus",
+    "level": 1,
+    "question": "Icarus flew with wings made of feathers and wax. What happened when he got too close to the Sun?",
+    "options": [
+      "The wax melted",
+      "The feathers turned to gold",
+      "The wind blew him home",
+      "The wings turned to stone"
+    ],
+    "answer": "The wax melted",
+    "explanation": "He fell into the sea. His father had warned him not to fly too high.",
+    "say": "Icarus: IK-uh-russ",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-004",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 1,
+    "question": "In Aesop's story, who won the race between the tortoise and the hare?",
+    "options": [
+      "The hare",
+      "The tortoise",
+      "It was a draw",
+      "They both gave up"
+    ],
+    "answer": "The tortoise",
+    "explanation": "The hare was so sure of winning that he stopped for a nap. Aesop was a storyteller in ancient Greece.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-005",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 1,
+    "question": "A shepherd boy kept tricking his village by shouting that which animal was coming?",
+    "options": [
+      "A bear",
+      "A lion",
+      "A fox",
+      "A wolf"
+    ],
+    "answer": "A wolf",
+    "explanation": "When a real wolf came, nobody believed him. This is another of Aesop's stories.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-006",
+    "subject": "tales",
+    "topic": "underworld",
+    "level": 1,
+    "question": "What was the Underworld in Greek myths?",
+    "options": [
+      "A city under the sea",
+      "A forest full of monsters",
+      "The place people went after they died",
+      "A cave full of treasure"
+    ],
+    "answer": "The place people went after they died",
+    "explanation": "It was ruled by the god Hades, so it was sometimes just called Hades too.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-007",
+    "subject": "tales",
+    "topic": "persephone",
+    "level": 1,
+    "question": "Persephone spent part of every year in the Underworld. Which season came when she returned?",
+    "options": [
+      "Spring",
+      "Autumn",
+      "Winter",
+      "None of them"
+    ],
+    "answer": "Spring",
+    "explanation": "Her mother Demeter, goddess of the harvest, was so happy that plants began to grow again.",
+    "say": "Persephone: per-SEFF-uh-nee",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-008",
+    "subject": "tales",
+    "topic": "labyrinth",
+    "level": 1,
+    "question": "What was the Labyrinth on the island of Crete?",
+    "options": [
+      "A tall tower",
+      "A huge ship",
+      "A confusing maze",
+      "A golden temple"
+    ],
+    "answer": "A confusing maze",
+    "explanation": "It was built for King Minos by an inventor called Daedalus.",
+    "say": "Labyrinth: LAB-uh-rinth",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-009",
+    "subject": "tales",
+    "topic": "orion",
+    "level": 1,
+    "question": "What did the hunter Orion become after he died?",
+    "options": [
+      "A mountain",
+      "A group of stars",
+      "An oak tree",
+      "A river"
+    ],
+    "answer": "A group of stars",
+    "explanation": "You can see Orion in the winter sky. Look for three bright stars in a row, which make his belt.",
+    "say": "Orion: uh-RY-un",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-010",
+    "subject": "tales",
+    "topic": "oracle",
+    "level": 1,
+    "question": "Why did people visit the oracle at Delphi?",
+    "options": [
+      "To hear about the future",
+      "To buy a new ship",
+      "To train as soldiers",
+      "To race chariots"
+    ],
+    "answer": "To hear about the future",
+    "explanation": "The oracle was a priestess of Apollo. People believed the god spoke through her.",
+    "checkBy": null
   }
 ]

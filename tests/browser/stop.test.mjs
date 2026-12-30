@@ -15,14 +15,15 @@ test('a full stop by mouse or touch, with feedback and a result', async ({ page,
     await expect(page.locator('#continue')).toBeInViewport();
     await press(page, isMobile, page.locator('#continue'));
   }
-  await expect(page.locator('#result-title')).toHaveText('Stop finished');
-  await expect(page.locator('#result-score')).toHaveText('8 out of 10 right');
+  await expect(page.locator('#result-title')).toHaveText('Fair winds!');
+  await expect(page.locator('#result-score')).toHaveText('8 out of 10 right. You won 3 laurels.');
+  await expect(page.locator('#result .laurel.won')).toHaveCount(3);
 
   await backToShip(page);
   await expect(page.locator('#last-stop')).toContainText('8 out of 10 right');
   // Finished for good: the next stop is a different one, even after reopening.
   await expect(page.locator('#next-title')).toHaveText('Stop 2');
-  await expect(page.locator('#next-difficulty')).toHaveText('Medium');
+  await expect(page.locator('#next-difficulty')).toHaveText('Easy');
   await page.reload();
   await expect(page.locator('#next-title')).toHaveText('Stop 2');
 });
@@ -36,7 +37,8 @@ test('a full stop by keyboard alone', async ({ page, site, isMobile }) => {
     await expect(page.locator('#feedback')).toBeVisible();
     await page.keyboard.press('Enter');
   }
-  await expect(page.locator('#result-score')).toHaveText('0 out of 10 right');
+  await expect(page.locator('#result-score')).toHaveText('0 out of 10 right. You won 1 laurel.');
+  await expect(page.locator('#result-title')).toHaveText('Rough seas, but you made it');
   await page.keyboard.press('Enter');
   await expect(page.locator('#last-stop')).toContainText('0 out of 10 right');
 });
@@ -92,4 +94,12 @@ test('hints appear only when asked for', async ({ page, site }) => {
   await expect(page.locator('#hint')).toBeHidden();
   await page.getByRole('button', { name: 'Show a hint' }).click();
   await expect(page.locator('#hint')).not.toBeEmpty();
+});
+
+test('how to say a name appears only after answering', async ({ page, site }) => {
+  site.changePack = (question) => ({ ...question, say: 'Cronus: KROH-nuss' });
+  await startStop(page, site);
+  await expect(page.locator('#say')).toBeHidden();
+  await page.locator('.option').first().click();
+  await expect(page.locator('#say')).toHaveText('How to say it. Cronus: KROH-nuss');
 });

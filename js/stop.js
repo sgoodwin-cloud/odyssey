@@ -3,14 +3,28 @@ import { element } from './element.js';
 import { createAnswer } from './engine/answers.js';
 import { shuffle } from './engine/pick.js';
 import { rematchStates } from './engine/rematches.js';
-import { finishStop, stopProgress } from './engine/stop.js';
-import { DIFFICULTIES, SUBJECTS, rematchNews } from './theme/greek.js';
+import { MAX_LAURELS, finishStop, laurelsFor, stopProgress } from './engine/stop.js';
+import { DIFFICULTIES, STOP_MESSAGES, SUBJECTS, headCount, hydraNews, laurelCount } from './theme/greek.js';
 
 const $ = (id) => document.getElementById(id);
 
 export function showDifficulty(badge, difficulty) {
   badge.textContent = DIFFICULTIES[difficulty];
   badge.className = `badge ${difficulty}`;
+}
+
+const SVG = 'http://www.w3.org/2000/svg';
+
+// Draws the laurels won, with the rest faded. The words beside them say how many.
+export function showLaurels(place, laurels) {
+  place.replaceChildren(...Array.from({ length: MAX_LAURELS }, (_, index) => {
+    const drawing = document.createElementNS(SVG, 'svg');
+    const use = document.createElementNS(SVG, 'use');
+    use.setAttribute('href', '#laurel');
+    drawing.setAttribute('class', index < laurels ? 'laurel won' : 'laurel');
+    drawing.append(use);
+    return drawing;
+  }));
 }
 
 // onLeave runs when the player goes back to the start screen, finished or not.
@@ -39,7 +53,7 @@ export function startStopScreen({ store, questions, onLeave }) {
     const usesVariant = Boolean(stop.variantIds?.includes(question.id));
     wording = usesVariant ? question.variant : question;
     $('rematch').hidden = !isRematch();
-    $('rematch').textContent = `Second chance: ${SUBJECTS[question.subject]}`;
+    $('rematch').textContent = `Hydra head: ${SUBJECTS[question.subject]}`;
     showMarks(marks);
     $('stop-count').textContent = `Question ${position + 1} of ${marks.length}`;
     $('stop-score').textContent = `${score} right so far`;
@@ -85,7 +99,9 @@ export function startStopScreen({ store, questions, onLeave }) {
     $('show-hint').hidden = true;
     $('verdict').textContent = correct ? 'Right!' : `Not this time. Right answer: ${answer}`;
     $('explanation').textContent = wording.explanation;
-    const news = rematchNews(rematchStates(answers).get(question.id), correct, isRematch());
+    $('say').hidden = !question.say;
+    $('say').textContent = question.say ? `How to say it. ${question.say}` : '';
+    const news = hydraNews(rematchStates(answers).get(question.id), correct, isRematch());
     $('rematch-news').textContent = news;
     $('rematch-news').hidden = !news;
     $('continue').textContent = complete ? 'Finish' : 'Next question';
@@ -119,13 +135,16 @@ export function startStopScreen({ store, questions, onLeave }) {
 
   function showResult({ score, marks }) {
     const wrong = marks.length - score;
-    $('result-title').textContent = isDen() ? 'All done' : 'Stop finished';
+    const laurels = laurelsFor(score);
+    $('result-laurels').hidden = isDen();
+    if (!isDen()) showLaurels($('result-laurels'), laurels);
+    $('result-title').textContent = isDen() ? 'Well fought!' : STOP_MESSAGES[laurels];
     $('result-score').textContent = isDen()
-      ? `${score} out of ${marks.length} won back`
-      : `${score} out of ${marks.length} right`;
+      ? `${score} out of ${marks.length} beaten`
+      : `${score} out of ${marks.length} right. You won ${laurelCount(laurels)}.`;
     $('result-rematches').hidden = !wrong;
     $('result-rematches').textContent =
-      `${wrong} ${wrong === 1 ? 'question' : 'questions'} will be back for another try.`;
+      `${headCount(wrong)} will be back in 2 days. That's your chance to beat ${wrong === 1 ? 'it' : 'them'}.`;
     $('playing').hidden = true;
     $('result').hidden = false;
     stage = 'over';
@@ -144,7 +163,7 @@ export function startStopScreen({ store, questions, onLeave }) {
       return;
     }
     $('stop-difficulty').hidden = isDen();
-    $('stop-subject').textContent = isDen() ? 'Second chances' : SUBJECTS[stop.subject];
+    $('stop-subject').textContent = isDen() ? "The Hydra's Den" : SUBJECTS[stop.subject];
     if (!isDen()) showDifficulty($('stop-difficulty'), stop.difficulty);
     $('result').hidden = true;
     $('playing').hidden = false;

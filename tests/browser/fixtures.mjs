@@ -42,10 +42,18 @@ export const onlineTest = test.extend({
 
 export { expect };
 
+// Opens the app, naming the captain if it's the first time on this device.
 export async function openApp(page, site) {
   await page.goto(site.url);
   await expect(page.locator('#offline-status')).toContainText('works offline');
+  await expect(page.locator('#naming:visible, #home:visible')).toHaveCount(1);
+  if (await page.locator('#naming').isHidden()) return;
+  await page.locator('#captain-name').fill('Robin');
+  await page.getByRole('button', { name: 'Set sail' }).click();
+  await expect(page.locator('#home')).toBeVisible();
 }
+
+export const openTab = (page, name) => page.locator('#tabs').getByRole('button', { name }).click();
 
 const packs = new URL('../../packs/', import.meta.url);
 // Every right answer, by wording. A question and its variant can share a wording.

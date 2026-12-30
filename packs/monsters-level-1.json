@@ -62,5 +62,105 @@
     "answer": "Horse",
     "explanation": "The wisest centaur was Chiron, who taught heroes such as Achilles.",
     "checkBy": null
+  },
+  {
+    "id": "monsters-l1-005",
+    "subject": "monsters",
+    "topic": "cerberus",
+    "level": 1,
+    "question": "Cerberus was the dog that guarded the Underworld. How many heads is he usually shown with?",
+    "options": [
+      "Two",
+      "Three",
+      "Five",
+      "Nine"
+    ],
+    "answer": "Three",
+    "explanation": "Cerberus stood at the gates to stop the dead from leaving.",
+    "say": "Cerberus: SUR-ber-us",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-006",
+    "subject": "monsters",
+    "topic": "cyclops",
+    "level": 1,
+    "question": "What is a Cyclops famous for having?",
+    "options": [
+      "Only one eye",
+      "A hundred arms",
+      "A long fish tail",
+      "Two heads"
+    ],
+    "answer": "Only one eye",
+    "explanation": "A Cyclops was a giant with a single eye in the middle of the forehead.",
+    "say": "Cyclops: SY-klops",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-007",
+    "subject": "monsters",
+    "topic": "phoenix",
+    "level": 1,
+    "question": "Which bird was said to rise again from its own ashes?",
+    "options": [
+      "The griffin",
+      "The peacock",
+      "The phoenix",
+      "The owl"
+    ],
+    "answer": "The phoenix",
+    "explanation": "In some stories it burst into flames first. Then a new phoenix rose from what was left.",
+    "say": "Phoenix: FEE-nix",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-008",
+    "subject": "monsters",
+    "topic": "griffin",
+    "level": 1,
+    "question": "A griffin had the body of a lion. Which bird did its head and wings come from?",
+    "options": [
+      "A swan",
+      "An owl",
+      "A raven",
+      "An eagle"
+    ],
+    "answer": "An eagle",
+    "explanation": "Griffins were said to guard gold from thieves.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-009",
+    "subject": "monsters",
+    "topic": "hippocampus",
+    "level": 1,
+    "question": "A hippocampus pulled the sea god's chariot. Its front half was a horse. What was its back half?",
+    "options": [
+      "A fish",
+      "A lion",
+      "A bird",
+      "A goat"
+    ],
+    "answer": "A fish",
+    "explanation": "The seahorse is named after it. In Greek, \"hippos\" means horse.",
+    "say": "Hippocampus: hip-uh-KAM-pus",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l1-010",
+    "subject": "monsters",
+    "topic": "dragon",
+    "level": 1,
+    "question": "What kind of creature guarded the Golden Fleece?",
+    "options": [
+      "A giant spider",
+      "A dragon",
+      "A three-headed dog",
+      "A lion"
+    ],
+    "answer": "A dragon",
+    "explanation": "The dragon never slept. The princess Medea used magic to make it doze off, so Jason could take the fleece.",
+    "checkBy": null
   }
 ]

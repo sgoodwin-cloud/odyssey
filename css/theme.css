@@ -1,30 +1,35 @@
-/* Every colour in the app lives here. */
+/* Every colour in the app lives here. Greek pottery: black figures on terracotta. */
 :root {
   color-scheme: light;
 
   /* Page */
-  --page: #e9eef6;
-  --surface: #ffffff;
-  --line: #c9d3e3;
-  --ink: #12213d;
-  --ink-soft: #4b5a75;
+  --page: #f3e6cf;
+  --surface: #fffaf0;
+  --line: #d9c3a0;
+  --ink: #1b1512;
+  --ink-soft: #64503f;
 
-  /* Main */
-  --main: #1d4e79;
-  --main-deep: #163c5e;
+  /* Pottery */
+  --clay: #c8643c;
+  --clay-soft: #dc8a5f;
+  --figure: #1b1512;
+  --detail: #f3e2c4;
+
+  /* Sea */
+  --main: #17466b;
   --on-main: #ffffff;
-  --accent: #ffd13b;
-  --on-accent: #12213d;
+  --accent: #f0b429;
+  --on-accent: #1b1512;
 
   /* Answers */
-  --right: #17723b;
-  --right-soft: #e2f4e8;
-  --wrong: #b3261e;
-  --wrong-soft: #fbe7e5;
+  --right: #17693a;
+  --right-soft: #e4f1dc;
+  --wrong: #a3211b;
+  --wrong-soft: #fae0d8;
 
   /* Difficulty, always shown with its label */
-  --easy: #0b7285;
-  --medium: #a14f00;
-  --hard: #86195a;
+  --easy: #0b6473;
+  --medium: #8f4700;
+  --hard: #7a1f4f;
   --on-difficulty: #ffffff;
 }

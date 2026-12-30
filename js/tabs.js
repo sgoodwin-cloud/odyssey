@@ -1,6 +1,6 @@
-// The Voyage and Topics tabs.
+// The Voyage, Topics and Settings tabs.
 const $ = (id) => document.getElementById(id);
-const TABS = ['voyage', 'topics'];
+const TABS = ['voyage', 'topics', 'settings'];
 
 let current = 'voyage';
 

@@ -4,7 +4,7 @@
     "subject": "gods",
     "group": "myth",
     "level": 1,
-    "count": 8
+    "count": 10
   },
   {
     "file": "gods-level-2.json",
@@ -25,7 +25,7 @@
     "subject": "monsters",
     "group": "myth",
     "level": 1,
-    "count": 4
+    "count": 10
   },
   {
     "file": "monsters-level-2.json",
@@ -46,7 +46,7 @@
     "subject": "heroes",
     "group": "myth",
     "level": 1,
-    "count": 3
+    "count": 10
   },
   {
     "file": "heroes-level-2.json",
@@ -67,7 +67,7 @@
     "subject": "tales",
     "group": "myth",
     "level": 1,
-    "count": 2
+    "count": 10
   },
   {
     "file": "tales-level-2.json",

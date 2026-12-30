@@ -1,7 +1,8 @@
 import { readFile } from 'node:fs/promises';
-import { backToShip, expect, findOption, startStop, openApp, playStop, test } from './fixtures.mjs';
+import { backToShip, expect, findOption, startStop, openApp, openTab, playStop, test } from './fixtures.mjs';
 
 async function saveBackup(page) {
+  await openTab(page, 'Settings');
   // Playwright's phone can't open the iPhone share sheet, so use a download.
   await page.evaluate(() => { navigator.canShare = undefined; });
   const [download] = await Promise.all([
@@ -34,7 +35,7 @@ test('a backup moves everything to another device, and loading it twice is harml
   await loadBackup(other, backup);
   await expect(other.locator('#backup-status')).toHaveText('Backup loaded. 11 new answers added.');
   await expect(other.locator('#last-stop')).toContainText('8 out of 10 right');
-  await expect(other.locator('#den-status')).toContainText('2 questions to come');
+  await expect(other.locator('#den-status')).toContainText('2 Hydra heads on the way');
 
   await loadBackup(other, backup);
   await expect(other.locator('#backup-status')).toHaveText('Backup loaded. There were no new answers in it.');
@@ -48,7 +49,9 @@ test('a bad file is refused and changes nothing', async ({ page, site }) => {
   await startStop(page, site);
   await page.getByRole('button', { name: 'Leave' }).click();
   await loadBackup(page, Buffer.from('{"holiday":"photos"}'));
+  await openTab(page, 'Settings');
   await expect(page.locator('#backup-status')).toContainText("isn't an Odyssey backup");
+  await openTab(page, 'Voyage');
   await expect(page.getByRole('button', { name: 'Carry on' })).toBeVisible();
 });
 

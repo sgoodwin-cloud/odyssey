@@ -46,5 +46,123 @@
     "answer": "His heel",
     "explanation": "His mother held him by the heel when she dipped him in a magical river.",
     "checkBy": null
+  },
+  {
+    "id": "heroes-l1-004",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 1,
+    "question": "What was the hero Heracles best known for?",
+    "options": [
+      "His great strength",
+      "His beautiful singing",
+      "His clever inventions",
+      "His fast ship"
+    ],
+    "answer": "His great strength",
+    "explanation": "Heracles was the son of Zeus and a human princess called Alcmene.",
+    "say": "Heracles: HERR-uh-kleez",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-005",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 1,
+    "question": "Heracles is often shown wearing the skin of which animal?",
+    "options": [
+      "A bear",
+      "A wolf",
+      "A lion",
+      "A bull"
+    ],
+    "answer": "A lion",
+    "explanation": "It came from the Nemean lion. No arrow or blade could cut through its fur.",
+    "say": "Nemean: nim-EE-un",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-006",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 1,
+    "question": "Which monster did Theseus fight inside the Labyrinth?",
+    "options": [
+      "Medusa",
+      "The Sphinx",
+      "The Hydra",
+      "The Minotaur"
+    ],
+    "answer": "The Minotaur",
+    "explanation": "Theseus was a prince of Athens. He sailed to the island of Crete to stop the monster.",
+    "say": "Theseus: THEE-see-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-007",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 1,
+    "question": "What was Jason looking for on his long voyage?",
+    "options": [
+      "A golden harp",
+      "The Golden Fleece",
+      "A golden crown",
+      "A golden sword"
+    ],
+    "answer": "The Golden Fleece",
+    "explanation": "A fleece is a sheep's woolly coat. This one came from a magical flying ram.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-008",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 1,
+    "question": "Which hero took ten years to sail home after the Trojan War?",
+    "options": [
+      "Achilles",
+      "Perseus",
+      "Odysseus",
+      "Theseus"
+    ],
+    "answer": "Odysseus",
+    "explanation": "His adventures are told in a long poem called the Odyssey, which gives this game its name.",
+    "say": "Odysseus: uh-DISS-ee-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-009",
+    "subject": "heroes",
+    "topic": "perseus",
+    "level": 1,
+    "question": "What did Perseus wear to help him fly?",
+    "options": [
+      "Winged sandals",
+      "A feathered cloak",
+      "A magic belt",
+      "A silver ring"
+    ],
+    "answer": "Winged sandals",
+    "explanation": "Hermes, the messenger of the gods, lent them to him.",
+    "say": "Perseus: PUR-see-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l1-010",
+    "subject": "heroes",
+    "topic": "atalanta",
+    "level": 1,
+    "question": "What was the huntress Atalanta famous for doing faster than anyone else?",
+    "options": [
+      "Swimming",
+      "Sewing",
+      "Climbing",
+      "Running"
+    ],
+    "answer": "Running",
+    "explanation": "She only lost a race when a man dropped golden apples and she stopped to pick them up.",
+    "say": "Atalanta: at-uh-LAN-tuh",
+    "checkBy": null
   }
 ]

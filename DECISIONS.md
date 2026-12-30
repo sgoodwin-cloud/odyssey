@@ -24,6 +24,10 @@ When a decision would help other apps, add an indented line under the table: `- 
 | 30 Dec 2026 | The 23 missing Level 1 mythology questions move from Milestone 2 to the start of Milestone 1 | A stop needs 10 questions in one topic at one level, and no mythology topic had that |
 | 30 Dec 2026 | Sync is copied across but switched off in one place | The app can't reach the online copy until its own schema exists, and the sync tests still run |
 | 30 Dec 2026 | The captain's name is on a list of settings that never leave the device | One list covers backups and sync, so neither can include it by mistake |
+| 30 Dec 2026 | Milestone 1 comes in two releases, with the database second | The game can be tried before anything touches the shared project |
+| 30 Dec 2026 | Space stops leave the main run until Urania's Isle. Their Hydra heads come back in the den | Mythology now has enough questions, and space was only standing in |
+| 30 Dec 2026 | Backups, signing in and updates move to a Settings tab | The player's screen only shows things to play |
+| 30 Dec 2026 | How to say a name shows after answering, not before | It could give the answer away |
 
 ## Inherited lessons
 

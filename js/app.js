@@ -1,9 +1,11 @@
 import { handOver, startBackup } from './backup.js';
 import { openStore } from './engine/store.js';
+import { startCaptain } from './captain.js';
 import { startGame } from './game.js';
 import { startInstall } from './install.js';
 import { loadQuestions } from './packs.js';
 import { startSync } from './sync.js';
+import { startTabs } from './tabs.js';
 import { checkForUpdate, startUpdates, useNewVersion } from './update.js';
 import { VERSION } from './version.js';
 
@@ -60,6 +62,9 @@ async function start() {
     $('storage-error').hidden = false;
     return;
   }
+  await startCaptain(store);
+  startTabs();
+  $('tabs').hidden = false;
   try {
     const questions = await loadQuestions();
     $('question-count').textContent = `${questions.length} questions loaded`;
@@ -73,8 +78,9 @@ async function start() {
       },
     });
   } catch {
-    $('question-count').textContent = "The questions didn't load. Check your connection and reopen the app.";
-    $('tabs').hidden = true;
+    $('question-count').textContent = "The questions didn't load.";
+    $('load-error').hidden = false;
+    $('tabs').querySelector('[data-tab=topics]').hidden = true;
   }
   sync.syncNow();
 }

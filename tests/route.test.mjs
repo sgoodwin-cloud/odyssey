@@ -20,15 +20,16 @@ test('levels follow the sea, drop when struggling and never run out', () => {
   assert.equal(levelFor({ subject: 'tales', difficulty: 'easy', sea: 1 }, pool, NOW), null);
 });
 
-test('stops take each topic in turn, then get harder', () => {
-  const questions = [...make('gods', [1, 2, 3]), ...make('space', [1, 2, 3]), ...make('tales', [1]).slice(1)];
-  const subjects = ['gods', 'tales', 'space'];
+test('stops take each topic in turn, always at the easy level', () => {
+  const questions = [...make('gods', [1, 2]), ...make('heroes', [1, 2]), ...make('tales', [1]).slice(1), ...make('space', [1])];
+  const subjects = ['gods', 'heroes', 'tales'];
   const form = subjectForm({ subjects, questions, stops: [], answers: [] });
-  const plans = Array.from({ length: 7 }, (_, place) =>
+  const plans = Array.from({ length: 4 }, (_, place) =>
     nextStop({ subjects, questions, stops: Array.from({ length: place }, (__, index) => done(index)), form, now: NOW }));
   assert.deepEqual(plans.map(({ place, subject, level }) => [place, subject, level]), [
-    [0, 'gods', 1], [1, 'space', 1], [2, 'gods', 2], [3, 'space', 2], [4, 'gods', 3], [5, 'space', 3], [6, 'gods', 1],
-  ], 'tales has only 9 questions, so it waits');
+    [0, 'gods', 1], [1, 'heroes', 1], [2, 'gods', 1], [3, 'heroes', 1],
+  ], 'tales has only 9 questions, so it waits, and space is never asked for');
+  assert.ok(plans.every((plan) => plan.difficulty === 'easy' && !('sea' in plan)));
   assert.equal(nextStop({ subjects: ['tales'], questions, stops: [], form, now: NOW }), null);
 });
 

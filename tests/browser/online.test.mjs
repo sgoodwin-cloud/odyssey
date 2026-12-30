@@ -1,10 +1,11 @@
 import { PASSWORD } from '../helpers/cloud.mjs';
 import { PLAYER } from '../helpers/database.mjs';
-import { backToShip, expect, findOption, onlineTest as test, openApp, playStop } from './fixtures.mjs';
+import { backToShip, expect, findOption, onlineTest as test, openApp, openTab, playStop } from './fixtures.mjs';
 
 const saved = (page) => expect(page.locator('#online-state')).toHaveText('Saved online');
 
 async function signIn(page, { email = 'player@example.com', password = PASSWORD } = {}) {
+  await openTab(page, 'Settings');
   await page.locator('#sign-in-open').click();
   await page.getByLabel('Email').fill(email);
   await page.getByLabel('Password').fill(password);
@@ -20,6 +21,7 @@ async function newDevice(browser, site) {
 
 // Plays the next stop, getting the first few questions wrong.
 async function playNext(page, wrong = 0) {
+  await openTab(page, 'Voyage');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   await playStop(page, { right: (number) => number > wrong });
   await backToShip(page);
@@ -40,7 +42,7 @@ test('a stop on one device shows up on the other, both ways', async ({ page, bro
   await signIn(phone);
   await expect(phone.locator('#last-stop')).toContainText('8 out of 10 right');
   await expect(phone.locator('#next-title')).toHaveText('Stop 2');
-  await expect(phone.locator('#den-status')).toContainText('2 questions to come');
+  await expect(phone.locator('#den-status')).toContainText('2 Hydra heads on the way');
   await saved(phone);
 
   await playNext(phone);
@@ -52,6 +54,7 @@ test('a stop on one device shows up on the other, both ways', async ({ page, bro
 test('a stop left halfway can be finished on the other device', async ({ page, browser, site, cloud }) => {
   await openApp(page, site);
   await signIn(page);
+  await openTab(page, 'Voyage');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   for (const number of [1, 2, 3]) {
     await expect(page.locator('#stop-count')).toHaveText(`Question ${number} of 10`);
@@ -63,12 +66,14 @@ test('a stop left halfway can be finished on the other device', async ({ page, b
 
   const phone = await newDevice(browser, site);
   await signIn(phone);
+  await openTab(phone, 'Voyage');
   await phone.getByRole('button', { name: 'Carry on' }).click();
   await playStop(phone, { from: 4 });
   await backToShip(phone);
   await saved(phone);
 
   // The computer still offers the stop, but checks before opening it.
+  await openTab(page, 'Voyage');
   await page.getByRole('button', { name: 'Carry on' }).click();
   await expect(page.locator('#home-news')).toContainText('played on another device');
   await expect(page.locator('#next-title')).toHaveText('Stop 2');
@@ -99,27 +104,31 @@ test('stops played offline go online later, and the first finish counts', async 
   await reopen(phone);
   for (const device of [page, phone]) {
     await expect(device.locator('#next-title')).toHaveText('Stop 2');
-    await expect(device.locator('#den-status')).toContainText('8 questions to come');
+    await expect(device.locator('#den-status')).toContainText('8 Hydra heads on the way');
   }
 });
 
 test('the same question answered on two devices settles on one answer and one score', async ({ page, browser, site, cloud }) => {
   await openApp(page, site);
   await signIn(page);
+  await openTab(page, 'Voyage');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   await page.getByRole('button', { name: 'Leave' }).click();
   await saved(page);
   const phone = await newDevice(browser, site);
   await signIn(phone);
+  await openTab(phone, 'Voyage');
   await expect(phone.getByRole('button', { name: 'Carry on' })).toBeVisible();
 
   await phone.context().setOffline(true);
+  await openTab(page, 'Voyage');
   await page.getByRole('button', { name: 'Carry on' }).click();
   await page.locator('.option').nth(await findOption(page, false)).click();
   await expect(page.locator('#verdict')).toContainText('Not this time');
+  await openTab(phone, 'Voyage');
   await phone.getByRole('button', { name: 'Carry on' }).click();
   await playStop(phone);
-  await expect(phone.locator('#result-score')).toHaveText('10 out of 10 right');
+  await expect(phone.locator('#result-score')).toContainText('10 out of 10 right');
   await backToShip(phone);
 
   // The wrong answer gets there first, so it stands.
@@ -171,6 +180,7 @@ test('two different voyages: the player chooses, and the old one can still be sa
   await phone.getByRole('button', { name: 'Use the online voyage' }).click();
   await expect(phone.locator('#next-title')).toHaveText('Stop 2');
   await phone.evaluate(() => { navigator.canShare = undefined; });
+  await openTab(phone, 'Settings');
   const [download] = await Promise.all([
     phone.waitForEvent('download'),
     phone.getByRole('button', { name: 'Save it as a file' }).click(),
@@ -242,6 +252,7 @@ test('a slow connection never holds up a stop for long', async ({ page, site, cl
   await signIn(page);
   await saved(page);
   cloud.delay = 10_000;
+  await openTab(page, 'Voyage');
   await page.getByRole('button', { name: 'Start', exact: true }).click();
   await expect(page.locator('#stop-count')).toHaveText('Question 1 of 10', { timeout: 4500 });
 });

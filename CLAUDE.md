@@ -9,8 +9,6 @@ A quiz game about Greek mythology for one player of primary school age. It's a s
 3. `DESIGN.md`: the rules of the game. It wins if anything disagrees
 4. `DECISIONS.md`: why things are the way they are
 
-During Milestone 0, also read `PORTING.md`.
-
 ## Rules
 
 - **Privacy:** the repo is public. Never write the player's name, age, school or results in code, tests, documents, commit messages or pull requests. Say "the player". Use invented names in tests.

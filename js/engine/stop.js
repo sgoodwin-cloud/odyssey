@@ -5,6 +5,13 @@ import { dueRematches, needsVariant, rematchStates } from './rematches.js';
 export const STOP_LENGTH = 10;
 export const MAX_REMATCHES = 3;
 
+// Every finished stop wins at least one laurel.
+export const MAX_LAURELS = 3;
+export function laurelsFor(score) {
+  if (score >= 8) return 3;
+  return score >= 5 ? 2 : 1;
+}
+
 export const questionsFor = (questions, { subject, level }, now) =>
   questions.filter((question) =>
     question.subject === subject && question.level === level && isCurrent(question, now));
