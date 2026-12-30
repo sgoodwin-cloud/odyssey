@@ -2,7 +2,7 @@
 
 A Greek mythology quiz game. Each quiz is a stop on a voyage across the ancient world.
 
-Once GitHub Pages is on, play it at https://sgoodwin-cloud.github.io/odyssey/.
+Play it at https://sgoodwin-cloud.github.io/odyssey/.
 
 Start with [STATUS.md](STATUS.md), then [DESIGN.md](DESIGN.md). The questions are in `packs/`.
 

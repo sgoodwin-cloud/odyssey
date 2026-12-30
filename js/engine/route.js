@@ -26,16 +26,16 @@ export function nextPlace(stops) {
 }
 
 // The plan for the next stop, or null if no subject has enough questions. Takes
-// each subject in turn, going round once at each difficulty.
+// each subject in turn, always at the easy level. Stops here have no sea, so
+// they won't count towards one later.
 export function nextStop({ subjects, questions, stops, form, now }) {
-  const ready = subjects.filter((subject) =>
-    levelFor({ subject, difficulty: 'easy', sea: 1 }, questions, now) !== null);
+  const levelOf = (subject) =>
+    levelFor({ subject, difficulty: 'easy', sea: 1, struggling: form.get(subject).struggling }, questions, now);
+  const ready = subjects.filter((subject) => levelOf(subject) !== null);
   if (!ready.length) return null;
   const place = nextPlace(stops);
   const subject = ready[place % ready.length];
-  const difficulty = DIFFICULTIES[Math.floor(place / ready.length) % DIFFICULTIES.length];
-  const { struggling } = form.get(subject);
-  return { place, subject, difficulty, level: levelFor({ subject, difficulty, sea: 1, struggling }, questions, now) };
+  return { place, subject, difficulty: 'easy', level: levelOf(subject) };
 }
 
 // The stop to carry on with, if there is one. Ignores any already finished on

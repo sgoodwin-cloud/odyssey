@@ -2,11 +2,11 @@
 import { subjectForm } from './engine/form.js';
 import { createDen, denStatus } from './engine/rematches.js';
 import { nextStop, unfinishedStop } from './engine/route.js';
-import { createStop } from './engine/stop.js';
+import { createStop, laurelsFor } from './engine/stop.js';
 import { protectStorage } from './engine/store.js';
-import { showDifficulty, startStopScreen } from './stop.js';
-import { hideTabs, showTab, startTabs } from './tabs.js';
-import { SUBJECTS, dayName } from './theme/greek.js';
+import { showDifficulty, showLaurels, startStopScreen } from './stop.js';
+import { hideTabs, showTab } from './tabs.js';
+import { SUBJECTS, VOYAGE_SUBJECTS, dayName, headCount, laurelCount } from './theme/greek.js';
 import { showTopics } from './topics.js';
 
 const $ = (id) => document.getElementById(id);
@@ -25,27 +25,38 @@ export async function startGame({ store, questions, onHome, catchUp }) {
   function showLastStop(finished) {
     const last = finished.at(-1);
     $('last-stop').hidden = !last;
-    if (last) $('last-stop').textContent = `Last stop: ${SUBJECTS[last.subject]}, ${last.score} out of ${last.questionIds.length} right`;
+    if (!last) return;
+    const laurels = laurelsFor(last.score);
+    $('last-score').textContent =
+      `${SUBJECTS[last.subject]}: ${last.score} out of ${last.questionIds.length} right, ${laurelCount(laurels)}`;
+    showLaurels($('last-laurels'), laurels);
+  }
+
+  // The drawing grows a neck for each head still to beat, as far as it can.
+  function showHydra(heads) {
+    $('hydra').querySelectorAll('.neck').forEach((neck, index) => {
+      neck.classList.toggle('gone', index >= heads);
+    });
   }
 
   function showDen(answers) {
     const { due, left, doneToday, waiting, nextDue, mastered } =
       denStatus({ questions, answers, busyIds, now: Date.now() });
-    const count = (number) => `${number} ${number === 1 ? 'question' : 'questions'}`;
     $('den').hidden = !(due.length || waiting || mastered);
     $('start-den').hidden = !left;
+    showHydra(due.length + waiting);
     if (left) {
-      $('den-status').textContent = `${count(due.length)} ready. Win them back here or at your next stops.`;
+      $('den-status').textContent = `${headCount(due.length)} ready to face. Fight here or at your next stops.`;
     } else if (due.length) {
-      $('den-status').textContent = `That's all for today. ${count(due.length)} still to win back.`;
+      $('den-status').textContent = `That's all for today. ${headCount(due.length)} still to beat.`;
     } else if (waiting) {
       $('den-status').textContent =
-        `${doneToday ? "That's all for today. " : ''}${count(waiting)} to come, from ${dayName(nextDue)}.`;
+        `${doneToday ? "That's all for today. " : ''}${headCount(waiting)} on the way, from ${dayName(nextDue)}.`;
     } else {
-      $('den-status').textContent = 'Nothing to win back at the moment.';
+      $('den-status').textContent = 'All quiet. There are no heads left to face.';
     }
     $('mastered').hidden = !mastered;
-    $('mastered').textContent = `${mastered} mastered so far`;
+    $('mastered').textContent = `${mastered} sealed for good so far`;
   }
 
   async function refresh() {
@@ -63,7 +74,7 @@ export async function startGame({ store, questions, onHome, catchUp }) {
     showDen(answers);
 
     const plan = unfinished ? null
-      : nextStop({ subjects: Object.keys(SUBJECTS), questions, stops, form, now: Date.now() });
+      : nextStop({ subjects: VOYAGE_SUBJECTS, questions, stops, form, now: Date.now() });
     next = unfinished ? { stop: unfinished } : plan && { plan };
 
     $('home').hidden = false;
@@ -94,7 +105,6 @@ export async function startGame({ store, questions, onHome, catchUp }) {
       onHome();
     },
   });
-  startTabs();
 
   $('start-stop').addEventListener('click', async () => {
     $('start-stop').disabled = true;

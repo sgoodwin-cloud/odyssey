@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  createStop, finishStop, pickQuestions, questionsFor, stopProgress,
+  createStop, finishStop, laurelsFor, pickQuestions, questionsFor, stopProgress,
 } from '../js/engine/stop.js';
 import { localDate } from '../js/engine/dates.js';
 
@@ -63,4 +63,8 @@ test('progress is worked out from the saved answers for that stop only', () => {
     [finishStop(stop, all, NOW).score, finishStop(stop, all, NOW).finishedAt],
     [7, NOW],
   );
+});
+
+test('every score wins between one and three laurels', () => {
+  assert.deepEqual(Array.from({ length: 11 }, (_, score) => laurelsFor(score)), [1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3]);
 });

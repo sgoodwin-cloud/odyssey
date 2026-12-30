@@ -83,6 +83,8 @@ A sea is eight stops and a monster: four easy stops, two medium and two hard.
 - Each mythology topic appears twice: once easy and once harder. The two topics that are medium in one sea are hard in the next.
 - The stops are worked out from the sea's number, so the same sea is the same on every device.
 
+**Before there is a map** (Milestone 1), stops take the four topics in turn, always Easy. They are saved without a sea, so they count towards the Hydra and topic knowledge but never towards a sea.
+
 ### Reaching the monster
 
 **[Trial]** The monster appears at 14 laurels. A player who finishes all eight stops with fewer is blown off course to an extra medium island, in a topic that hasn't had a medium one yet. After two extra islands the monster appears whatever the total. No one ever restarts a sea.
@@ -204,9 +206,11 @@ Sealing a neck earns drachmas but no laurels, so there's no reason to get things
 - **Look:** inspired by Greek pottery, with black figures on terracotta, cream and deep sea blue. Cards use simple drawn silhouettes. All art is original.
 - **Monsters** should be dramatic but not gory. Battles are about outwitting them.
 - **Reading level:** short sentences and everyday words. Explain any unusual word where it's used.
-- **Names:** Greek names are hard to read, so a question or card can carry an optional `say` field, such as "KROH-nuss" for Cronus. Check each one before adding it.
+- **Names:** Greek names are hard to read, so a question or card can carry an optional `say` field, such as "Cronus: KROH-nuss". It shows after the question is answered, so it never gives the answer away. Check each one before adding it.
 - **Greek names, not Roman:** Heracles rather than Hercules, with the Roman name in the explanation where it helps.
 - **Content:** keep the myths suitable for a primary school library. Leave out the sexual and most violent parts.
+- **Screens:** three tabs. Voyage is for playing, Topics shows how well each one is known, and Settings holds the captain's name, backups, signing in and updates, so the player's screen stays clear.
+- **The Hydra** in its den grows a neck for each head still to beat, up to seven.
 - **Difficulty** is always shown with a word as well as a colour.
 
 ## 10. Technical approach
@@ -217,7 +221,7 @@ An installable web app on GitHub Pages, in plain HTML, CSS and JavaScript with n
 - The map scrolls up the screen as the ship sails on, starting from the harbour at the bottom. Wider screens show more of the sea around it, not a different map.
 - Everything works by tap, click or keyboard. Nothing depends on hovering or on small tap targets.
 - On a phone, add the app to the home screen before playing. An iPhone's home-screen app and Safari keep separate progress until each is signed in.
-- Start as a one-off copy of Up the Leagues, then let the two apps go their own ways. `PORTING.md` says what to keep, change and remove.
+- Start as a one-off copy of Up the Leagues, then let the two apps go their own ways.
 - Keep three things separate, as Up the Leagues does: the **engine** (stops, seas, Hydra, saving), the **theme** (words, art, colours) and the **question packs** (data only).
 
 ### Question packs
@@ -232,14 +236,14 @@ JSON files, one per subject and level, such as `packs/gods-level-1.json`. `packs
 
 | | Level 1 | Level 2 | Level 3 | Total |
 |---|---|---|---|---|
-| Mythology | 17 | 17 | 16 | 50 |
+| Mythology | 40 | 17 | 16 | 73 |
 | Space | 10 | 10 | 10 | 30 |
 
 **Mythology questions needed, across the four topics**
 
 | | Each topic | Total | Still to write |
 |---|---|---|---|
-| Sea 1: Levels 1 to 3 | 10 at each level | 120 | 70 |
+| Sea 1: Levels 1 to 3 | 10 at each level | 120 | 47 |
 | Sea 2: more at Levels 2 and 3 | 10 more at each level | 80 | 80 |
 | Sea 2: Level 4 | 10 | 40 | 40 |
 
@@ -280,6 +284,9 @@ Copied from Up the Leagues, where it is built and in use. It has its own schema,
 | Settings changed on both | The latest change |
 
 - Test that this login can't read anything else in the project, and that logins for other apps can't read this.
+- The shared project holds other personal data. Add the new schema only, and show a parent the SQL before running it.
+- The schema also has to be added to the project's list of exposed schemas before the app can reach it. Add it to the list, and don't replace what's there.
+- The database tests run a pretend Supabase project, so they never touch the real one. Keep it that way.
 
 ### Privacy
 

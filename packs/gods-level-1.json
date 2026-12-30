@@ -126,5 +126,38 @@
     "answer": "Ares",
     "explanation": "The Romans called him Mars, which is where the planet gets its name.",
     "checkBy": null
+  },
+  {
+    "id": "gods-l1-009",
+    "subject": "gods",
+    "topic": "aphrodite",
+    "level": 1,
+    "question": "Who is the goddess of love and beauty?",
+    "options": [
+      "Hera",
+      "Aphrodite",
+      "Artemis",
+      "Demeter"
+    ],
+    "answer": "Aphrodite",
+    "explanation": "The Romans called her Venus, which is where the planet gets its name.",
+    "say": "Aphrodite: aff-ruh-DIE-tee",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l1-010",
+    "subject": "gods",
+    "topic": "apollo",
+    "level": 1,
+    "question": "Which god of music and poetry is often shown with a lyre, a kind of small harp?",
+    "options": [
+      "Ares",
+      "Poseidon",
+      "Hades",
+      "Apollo"
+    ],
+    "answer": "Apollo",
+    "explanation": "Apollo was also the god of archery, healing and light. Artemis was his twin sister.",
+    "checkBy": null
   }
 ]

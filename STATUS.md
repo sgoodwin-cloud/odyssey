@@ -3,27 +3,27 @@
 Update this at the end of every session. Keep it short, and replace old text instead of adding to it.
 
 **Last updated:** 30 December 2026
-**Version:** 0.1.0
-**Milestone:** 0, built and waiting to go live
+**Version:** 0.2.0
+**Milestone:** 1, first of two releases built and waiting to go live
 
 ## Where things are
 
-The Up the Leagues code has been copied and renamed, and the football and league parts have gone. The start screen and wording are plain stand-ins until Milestone 1. All 80 starter questions are in `packs/`, and their facts have been checked against Wikipedia.
+Milestone 0 is live at https://sgoodwin-cloud.github.io/odyssey/.
 
-Only space stops can be played so far. A stop needs 10 questions in one topic at one level, and no mythology topic has that yet.
+Version 0.2.0 has the Greek look, the captain's name, laurels, and Hydra heads with their den. The 23 new Level 1 questions are in, so all four mythology topics can be played. Their facts have been checked against Wikipedia. There are 40 Level 1 questions, so they start to repeat after four stops.
 
 Sync is switched off in `js/online-config.js`. Leave it off until the `odyssey` schema exists.
 
 ## Next step
 
-Go live, then delete `PORTING.md` and start Milestone 1. Its first job is the 23 missing Level 1 mythology questions. Section 5 of `PORTING.md` also covers the database, so move anything still needed into `DESIGN.md` first.
+The second release of Milestone 1: the database schema, the player's login and sync. The care needed is listed under Sync in `DESIGN.md`. Show a parent `supabase/odyssey.sql` before running it.
+
+Messages about sync, such as being signed out, only show in Settings. Before switching it on, show the ones that matter on the Voyage tab too.
 
 ## Waiting on a parent
 
-- Merging the Milestone 0 pull request
-- Making the repo public and turning on GitHub Pages
-- A quick look at the app on a real iPhone, as the tests only imitate one
-- Creating the player's login, during Milestone 1
+- Reading the 23 new questions, then merging the pull request
+- Creating the player's login, for the second release
 
 ## Known problems
 

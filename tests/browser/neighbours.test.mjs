@@ -1,5 +1,5 @@
 // Up the Leagues shares this web address, so it shares the browser's storage too.
-import { backToShip, expect, openApp, playStop, startStop, test } from './fixtures.mjs';
+import { backToShip, expect, openApp, openTab, playStop, startStop, test } from './fixtures.mjs';
 
 const lookAtNeighbour = (page) => page.evaluate(async () => {
   const database = await new Promise((resolve, reject) => {
@@ -42,6 +42,7 @@ test('Up the Leagues progress and files are left alone', async ({ page, site }) 
   await playStop(page, { right: (number) => number > 2 });
   await backToShip(page);
   site.version = '99.0.0';
+  await openTab(page, 'Settings');
   await page.getByRole('button', { name: 'Check for update' }).click();
   await page.getByRole('button', { name: 'Update', exact: true }).click();
   await expect(page.locator('#version')).toHaveText('Version 99.0.0');
