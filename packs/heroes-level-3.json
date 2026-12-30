@@ -1,0 +1,66 @@
+[
+  {
+    "id": "heroes-l3-001",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 3,
+    "question": "Who gave Theseus a ball of thread so he could find his way out of the Labyrinth?",
+    "options": [
+      "Ariadne",
+      "Andromeda",
+      "Medea",
+      "Penelope"
+    ],
+    "answer": "Ariadne",
+    "explanation": "Ariadne was the daughter of King Minos of Crete.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-002",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 3,
+    "question": "Which enchantress turned Odysseus's men into pigs?",
+    "options": [
+      "Circe",
+      "Medea",
+      "Cassandra",
+      "Calypso"
+    ],
+    "answer": "Circe",
+    "explanation": "Odysseus resisted her magic with a special herb given to him by Hermes.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-003",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 3,
+    "question": "What was the name of the island home Odysseus was trying to get back to?",
+    "options": [
+      "Ithaca",
+      "Rhodes",
+      "Naxos",
+      "Crete"
+    ],
+    "answer": "Ithaca",
+    "explanation": "His journey home from Troy took ten years.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-004",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 3,
+    "question": "Which Trojan prince took Helen to Troy, starting the Trojan War?",
+    "options": [
+      "Menelaus",
+      "Paris",
+      "Ajax",
+      "Hector"
+    ],
+    "answer": "Paris",
+    "explanation": "Helen was married to Menelaus, King of Sparta, so the Greeks sailed to Troy to get her back.",
+    "checkBy": null
+  }
+]

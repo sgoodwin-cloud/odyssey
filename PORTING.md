@@ -1,6 +1,6 @@
 # Starting from Up the Leagues
 
-Used once, in Milestone 0. Delete this file when that milestone is finished.
+Used once, in Milestone 0. Sections 1 to 4 are done. Delete this file when that milestone is finished, once section 5 has been carried into Milestone 1.
 
 **Source:** https://github.com/sgoodwin-cloud/up-the-leagues, v0.13.0, commit `b8d4d8e`. If it has moved on, use the latest version and look through what changed.
 

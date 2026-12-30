@@ -1,0 +1,162 @@
+[
+  {
+    "id": "space-l2-001",
+    "subject": "space",
+    "topic": "venus",
+    "level": 2,
+    "question": "Which is the hottest planet in our solar system?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Jupiter"
+    ],
+    "answer": "Venus",
+    "explanation": "Mercury is closer to the Sun, but Venus has thick clouds and air that trap the heat. It's about 465°C there.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-002",
+    "subject": "space",
+    "topic": "neptune",
+    "level": 2,
+    "question": "Which planet is furthest from the Sun?",
+    "options": [
+      "Saturn",
+      "Neptune",
+      "Uranus",
+      "Mercury"
+    ],
+    "answer": "Neptune",
+    "explanation": "Neptune takes about 165 years to go around the Sun once. It's named after the Roman version of Poseidon.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-003",
+    "subject": "space",
+    "topic": "asteroids",
+    "level": 2,
+    "question": "The main asteroid belt lies between Mars and which other planet?",
+    "options": [
+      "Uranus",
+      "Neptune",
+      "Jupiter",
+      "Earth"
+    ],
+    "answer": "Jupiter",
+    "explanation": "Asteroids are lumps of rock and metal left over from when the planets formed.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-004",
+    "subject": "space",
+    "topic": "jupiter",
+    "level": 2,
+    "question": "What is Jupiter's Great Red Spot?",
+    "options": [
+      "A deep crater",
+      "A giant storm",
+      "A huge volcano",
+      "A dusty red desert"
+    ],
+    "answer": "A giant storm",
+    "explanation": "The storm is wider than the whole Earth, and it has been blowing for well over a hundred years.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-005",
+    "subject": "space",
+    "topic": "gravity",
+    "level": 2,
+    "question": "Which force keeps the planets going around the Sun?",
+    "options": [
+      "Electricity",
+      "Friction",
+      "Air resistance",
+      "Gravity"
+    ],
+    "answer": "Gravity",
+    "explanation": "The Sun's gravity pulls on the planets, which stops them flying off into space.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-006",
+    "subject": "space",
+    "topic": "uranus",
+    "level": 2,
+    "question": "Which planet is tipped over so far that it spins on its side?",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Neptune",
+      "Mars"
+    ],
+    "answer": "Uranus",
+    "explanation": "Scientists think something huge may have crashed into Uranus long ago and knocked it over.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-007",
+    "subject": "space",
+    "topic": "comets",
+    "level": 2,
+    "question": "What are comets mostly made of?",
+    "options": [
+      "Fire and smoke",
+      "Ice and dust",
+      "Hot melted lava",
+      "Gold and silver"
+    ],
+    "answer": "Ice and dust",
+    "explanation": "When a comet gets close to the Sun, some of its ice turns to gas and makes a long glowing tail.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-008",
+    "subject": "space",
+    "topic": "mars",
+    "level": 2,
+    "question": "Olympus Mons is the tallest volcano on any planet we know of. Which planet is it on?",
+    "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Earth"
+    ],
+    "answer": "Mars",
+    "explanation": "It's named after Mount Olympus, the home of the Greek gods, and it's more than twice as tall as Mount Everest.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-009",
+    "subject": "space",
+    "topic": "milky-way",
+    "level": 2,
+    "question": "What is the name of the galaxy we live in?",
+    "options": [
+      "The Big Dipper",
+      "Orion's Belt",
+      "The Milky Way",
+      "Andromeda"
+    ],
+    "answer": "The Milky Way",
+    "explanation": "In a Greek myth, the Milky Way was made from milk spilled by the goddess Hera.",
+    "checkBy": null
+  },
+  {
+    "id": "space-l2-010",
+    "subject": "space",
+    "topic": "constellations",
+    "level": 2,
+    "question": "What do we call a group of stars that makes a pattern in the sky?",
+    "options": [
+      "A solar system",
+      "A satellite",
+      "A constellation",
+      "A meteor shower"
+    ],
+    "answer": "A constellation",
+    "explanation": "Many constellations are named after Greek myths, including Orion, Perseus and Pegasus.",
+    "checkBy": null
+  }
+]

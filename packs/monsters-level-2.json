@@ -1,0 +1,50 @@
+[
+  {
+    "id": "monsters-l2-001",
+    "subject": "monsters",
+    "topic": "hydra",
+    "level": 2,
+    "question": "What happened when you cut off one of the Hydra's heads?",
+    "options": [
+      "It shrank to half its size",
+      "Two more grew back",
+      "It started breathing fire",
+      "It turned to stone"
+    ],
+    "answer": "Two more grew back",
+    "explanation": "Heracles beat it with help from his nephew, who sealed the necks with fire.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-002",
+    "subject": "monsters",
+    "topic": "sphinx",
+    "level": 2,
+    "question": "The Sphinx, who asked tricky riddles, had the body of which animal?",
+    "options": [
+      "Bull",
+      "Lion",
+      "Horse",
+      "Serpent"
+    ],
+    "answer": "Lion",
+    "explanation": "The Greek Sphinx had a woman's head, a lion's body and a bird's wings.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-003",
+    "subject": "monsters",
+    "topic": "sirens",
+    "level": 2,
+    "question": "How did the Sirens lure sailors towards the rocks?",
+    "options": [
+      "By dancing",
+      "By offering treasure",
+      "By singing",
+      "By waving lamps"
+    ],
+    "answer": "By singing",
+    "explanation": "Odysseus had his crew plug their ears with wax.",
+    "checkBy": null
+  }
+]

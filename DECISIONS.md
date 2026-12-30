@@ -21,6 +21,9 @@ When a decision would help other apps, add an indented line under the table: `- 
 | 30 Dec 2026 | The captain's name stays on the device | The online copy never needs the player's real name |
 | 30 Dec 2026 | Card art is simple silhouettes | It suits the pottery look, and every sea needs 12 cards |
 | 30 Dec 2026 | Phone first, with tablet and computer fully supported | A phone is the most likely device, but all three may be used |
+| 30 Dec 2026 | The 23 missing Level 1 mythology questions move from Milestone 2 to the start of Milestone 1 | A stop needs 10 questions in one topic at one level, and no mythology topic had that |
+| 30 Dec 2026 | Sync is copied across but switched off in one place | The app can't reach the online copy until its own schema exists, and the sync tests still run |
+| 30 Dec 2026 | The captain's name is on a list of settings that never leave the device | One list covers backups and sync, so neither can include it by mistake |
 
 ## Inherited lessons
 

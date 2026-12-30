@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tales-l1-001",
+    "subject": "tales",
+    "topic": "pandora",
+    "level": 1,
+    "question": "Who opened a box (or jar) and let troubles out into the world?",
+    "options": [
+      "Helen",
+      "Ariadne",
+      "Pandora",
+      "Persephone"
+    ],
+    "answer": "Pandora",
+    "explanation": "Pandora's curiosity got the better of her. The one thing left inside was hope.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l1-002",
+    "subject": "tales",
+    "topic": "midas",
+    "level": 1,
+    "question": "King Midas was granted a wish. What happened to things he touched?",
+    "options": [
+      "They vanished completely",
+      "They turned to stone",
+      "They turned to gold",
+      "They froze into ice"
+    ],
+    "answer": "They turned to gold",
+    "explanation": "Even his food turned to gold, so he soon wished he could undo it.",
+    "checkBy": null
+  }
+]
