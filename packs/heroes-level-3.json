@@ -62,5 +62,106 @@
     "answer": "Paris",
     "explanation": "Helen was married to Menelaus, King of Sparta, so the Greeks sailed to Troy to get her back.",
     "checkBy": null
+  },
+  {
+    "id": "heroes-l3-005",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 3,
+    "question": "Heracles had to fetch a belt from Queen Hippolyta. Who were her people?",
+    "options": [
+      "The Spartans",
+      "The Amazons",
+      "The Argonauts",
+      "The Trojans"
+    ],
+    "answer": "The Amazons",
+    "explanation": "The Amazons were famous warrior women. The belt was a present to Hippolyta from her father Ares.",
+    "say": "Hippolyta: hip-OL-it-uh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-006",
+    "subject": "heroes",
+    "topic": "atalanta",
+    "level": 3,
+    "question": "A young man used golden apples to win a race against Atalanta. Which goddess gave them to him?",
+    "options": [
+      "Athena",
+      "Hera",
+      "Aphrodite",
+      "Demeter"
+    ],
+    "answer": "Aphrodite",
+    "explanation": "He rolled an apple in front of Atalanta each time she got ahead. In this story his name is Hippomenes.",
+    "say": "Hippomenes: hip-OM-in-eez",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-007",
+    "subject": "heroes",
+    "topic": "penelope",
+    "level": 3,
+    "question": "Odysseus's wife Penelope said she would marry again when her weaving was finished. How did she make it last for years?",
+    "options": [
+      "She undid it every night",
+      "She hid all the wool",
+      "She used very thin thread",
+      "She kept breaking the loom"
+    ],
+    "answer": "She undid it every night",
+    "explanation": "Penelope wanted more time, because she hoped that Odysseus would come home. Her trick worked for three years.",
+    "say": "Penelope: puh-NEL-uh-pee",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-008",
+    "subject": "heroes",
+    "topic": "bellerophon",
+    "level": 3,
+    "question": "What did Athena give Bellerophon to help him tame Pegasus?",
+    "options": [
+      "A silver whistle",
+      "A magic carrot",
+      "A velvet saddle",
+      "A golden bridle"
+    ],
+    "answer": "A golden bridle",
+    "explanation": "A bridle is the set of straps that goes on a horse's head. Bellerophon dreamed that Athena had put it beside him.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-009",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 3,
+    "question": "Who was the greatest warrior on the Trojan side in the Trojan War?",
+    "options": [
+      "Achilles",
+      "Hector",
+      "Ajax",
+      "Odysseus"
+    ],
+    "answer": "Hector",
+    "explanation": "Hector was the eldest son of the king of Troy. In the end, he lost a fight with Achilles.",
+    "say": "Hector: HEK-ter",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-010",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 3,
+    "question": "Before he could meet his father, young Theseus had to find a sword and some sandals. Where were they hidden?",
+    "options": [
+      "In a deep well",
+      "Inside a hollow tree",
+      "At the top of a tower",
+      "Under a huge rock"
+    ],
+    "answer": "Under a huge rock",
+    "explanation": "His father was the king of Athens. Moving the rock proved that Theseus was strong enough to go and find him.",
+    "say": "Theseus: THEE-see-us",
+    "checkBy": null
   }
 ]

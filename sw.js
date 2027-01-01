@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // Raise VERSION here and in js/version.js on every release.
-const VERSION = '0.3.0';
+const VERSION = '0.4.0';
 
 // Other apps can share this web address, so only touch caches with this prefix.
 const PREFIX = 'odyssey-';
@@ -53,19 +53,23 @@ const FILES = [
   'packs/gods-level-1.json',
   'packs/gods-level-2.json',
   'packs/gods-level-3.json',
+  'packs/gods-level-4.json',
   'packs/heroes-level-1.json',
   'packs/heroes-level-2.json',
   'packs/heroes-level-3.json',
+  'packs/heroes-level-4.json',
   'packs/index.json',
   'packs/monsters-level-1.json',
   'packs/monsters-level-2.json',
   'packs/monsters-level-3.json',
+  'packs/monsters-level-4.json',
   'packs/space-level-1.json',
   'packs/space-level-2.json',
   'packs/space-level-3.json',
   'packs/tales-level-1.json',
   'packs/tales-level-2.json',
   'packs/tales-level-3.json',
+  'packs/tales-level-4.json',
 ];
 
 const scope = self.registration.scope;

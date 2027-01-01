@@ -236,18 +236,18 @@ JSON files, one per subject and level, such as `packs/gods-level-1.json`. `packs
 
 **Questions so far**
 
-| | Level 1 | Level 2 | Level 3 | Total |
-|---|---|---|---|---|
-| Mythology | 40 | 17 | 16 | 73 |
-| Space | 10 | 10 | 10 | 30 |
+| | Level 1 | Level 2 | Level 3 | Level 4 | Total |
+|---|---|---|---|---|---|
+| Mythology | 40 | 40 | 40 | 40 | 160 |
+| Space | 10 | 10 | 10 | 0 | 30 |
 
 **Mythology questions needed, across the four topics**
 
 | | Each topic | Total | Still to write |
 |---|---|---|---|
-| Sea 1: Levels 1 to 3 | 10 at each level | 120 | 47 |
+| Sea 1: Levels 1 to 3 | 10 at each level | 120 | 0 |
 | Sea 2: more at Levels 2 and 3 | 10 more at each level | 80 | 80 |
-| Sea 2: Level 4 | 10 | 40 | 40 |
+| Sea 2: Level 4 | 10 | 40 | 0 |
 
 Space has enough for Urania's Isle.
 

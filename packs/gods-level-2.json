@@ -62,5 +62,103 @@
     "answer": "Demeter",
     "explanation": "Demeter made the crops grow. She was also Persephone's mother.",
     "checkBy": null
+  },
+  {
+    "id": "gods-l2-005",
+    "subject": "gods",
+    "topic": "hestia",
+    "level": 2,
+    "question": "Which goddess looked after the hearth, the fireplace at the heart of every home?",
+    "options": [
+      "Aphrodite",
+      "Artemis",
+      "Nike",
+      "Hestia"
+    ],
+    "answer": "Hestia",
+    "explanation": "Hestia was one of Zeus's sisters. When the Greeks started a new town, they carried some of her fire there from their old one.",
+    "say": "Hestia: HESS-tee-uh",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-006",
+    "subject": "gods",
+    "topic": "olympians",
+    "level": 2,
+    "question": "Zeus, Poseidon and Hades shared out the world between them. How did they decide who got which part?",
+    "options": [
+      "They ran a race",
+      "They drew lots",
+      "They had a wrestling match",
+      "They asked their mother to choose"
+    ],
+    "answer": "They drew lots",
+    "explanation": "Drawing lots is like picking names out of a hat. Zeus got the sky, Poseidon got the sea and Hades got the Underworld.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-007",
+    "subject": "gods",
+    "topic": "hades",
+    "level": 2,
+    "question": "What happened to anyone who wore the special helmet that belonged to Hades?",
+    "options": [
+      "They became invisible",
+      "They could breathe under water",
+      "They grew as tall as a giant",
+      "They could talk to animals"
+    ],
+    "answer": "They became invisible",
+    "explanation": "The Cyclopes made the helmet for Hades. The hero Perseus wore it on his quest to beat Medusa.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-008",
+    "subject": "gods",
+    "topic": "helios",
+    "level": 2,
+    "question": "What did the sun god Helios do every day?",
+    "options": [
+      "Lit a giant lamp on a mountain",
+      "Rolled a golden ball up a hill",
+      "Drove a chariot across the sky",
+      "Fired a burning arrow into the sea"
+    ],
+    "answer": "Drove a chariot across the sky",
+    "explanation": "The Greeks used this story to explain why the Sun moves across the sky. Horses pulled his chariot.",
+    "say": "Helios: HEE-lee-oss",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-009",
+    "subject": "gods",
+    "topic": "pan",
+    "level": 2,
+    "question": "Pan was the god of shepherds and wild places. Which animal did his legs and horns come from?",
+    "options": [
+      "A bull",
+      "A goat",
+      "A deer",
+      "A horse"
+    ],
+    "answer": "A goat",
+    "explanation": "Pan played music on pipes made from reeds. The word 'panic' comes from his name.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-010",
+    "subject": "gods",
+    "topic": "athena",
+    "level": 2,
+    "question": "Athena and Poseidon both wanted to be the special god of Athens. What did Athena give the people to win?",
+    "options": [
+      "A golden crown",
+      "A flock of sheep",
+      "An olive tree",
+      "A fast ship"
+    ],
+    "answer": "An olive tree",
+    "explanation": "Poseidon made a spring, but its water was salty. The olive tree gave the people food, oil and wood.",
+    "checkBy": null
   }
 ]

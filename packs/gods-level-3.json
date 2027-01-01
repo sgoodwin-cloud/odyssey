@@ -110,5 +110,54 @@
     "answer": "Ambrosia",
     "explanation": "The gods ate ambrosia and drank nectar, which helped keep them immortal.",
     "checkBy": null
+  },
+  {
+    "id": "gods-l3-008",
+    "subject": "gods",
+    "topic": "rhea",
+    "level": 3,
+    "question": "Cronus swallowed his children, but not Zeus. What did their mother Rhea trick him into swallowing instead?",
+    "options": [
+      "A loaf of bread shaped like a baby",
+      "A wooden doll with golden hair",
+      "A pumpkin dressed in a blanket",
+      "A stone wrapped in baby clothes"
+    ],
+    "answer": "A stone wrapped in baby clothes",
+    "explanation": "Rhea hid baby Zeus in a cave on the island of Crete. Later, Cronus was made to bring the other children back up.",
+    "say": "Rhea: REE-uh",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-009",
+    "subject": "gods",
+    "topic": "hermes",
+    "level": 3,
+    "question": "What did Hermes steal from Apollo on the day he was born?",
+    "options": [
+      "His cattle",
+      "His golden bow",
+      "His silver chariot",
+      "His laurel crown"
+    ],
+    "answer": "His cattle",
+    "explanation": "Hermes had also made the first lyre, using a tortoise shell. He gave it to Apollo to make up for the trick.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-010",
+    "subject": "gods",
+    "topic": "fates",
+    "level": 3,
+    "question": "The three Fates decided how long each person would live. What did they use to do it?",
+    "options": [
+      "A candle",
+      "A thread",
+      "A pair of dice",
+      "An hourglass"
+    ],
+    "answer": "A thread",
+    "explanation": "One Fate spun the thread of life, one measured it and one cut it. Even the gods had to respect them.",
+    "checkBy": null
   }
 ]

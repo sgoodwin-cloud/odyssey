@@ -32,13 +32,13 @@ Until Milestone 2 there is no map, so stops are a set run through the four topic
 
 ## Milestone 2: The first sea
 
-- [ ] Write the other 47 mythology questions for Sea 1
+- [x] Write the other 47 mythology questions for Sea 1
 - [ ] Map of the Sea of Crete, with eight stops and a choice in each leg
 - [ ] Extra islands for a player short of laurels
 - [ ] The Minotaur
 - [ ] Patron god
 - [ ] The first 12 myth cards, the collection book and the family tree (started early: a Cards tab with five pictures)
-- [ ] Write the 120 questions for Sea 2
+- [ ] Write the 120 questions for Sea 2 (the 40 at Level 4 are done, leaving 40 each at Levels 2 and 3)
 
 **Done when:** the first sea can be played from harbour to Minotaur on a phone, a tablet and a computer.
 

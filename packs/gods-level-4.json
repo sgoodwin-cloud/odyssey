@@ -1,0 +1,171 @@
+[
+  {
+    "id": "gods-l4-001",
+    "subject": "gods",
+    "topic": "rhea",
+    "level": 4,
+    "question": "Zeus, Poseidon and Hades all had the same mother. Who was she?",
+    "options": [
+      "Gaia",
+      "Leto",
+      "Themis",
+      "Rhea"
+    ],
+    "answer": "Rhea",
+    "explanation": "Rhea was one of the Titans, and she was married to Cronus. Hera, Demeter and Hestia were her children too.",
+    "say": "Rhea: REE-uh",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-002",
+    "subject": "gods",
+    "topic": "leto",
+    "level": 4,
+    "question": "Who was the mother of the twins Apollo and Artemis?",
+    "options": [
+      "Hera",
+      "Leto",
+      "Maia",
+      "Demeter"
+    ],
+    "answer": "Leto",
+    "explanation": "Leto was the daughter of two Titans. In the best-known story, the twins were born on the small island of Delos.",
+    "say": "Leto: LEE-toh",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-003",
+    "subject": "gods",
+    "topic": "gaia",
+    "level": 4,
+    "question": "What was the goddess Gaia in charge of?",
+    "options": [
+      "The Earth",
+      "The Moon",
+      "The sea",
+      "The wind"
+    ],
+    "answer": "The Earth",
+    "explanation": "Gaia was one of the very first gods. She was the mother of the Titans and the grandmother of Zeus.",
+    "say": "Gaia: GUY-uh",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-004",
+    "subject": "gods",
+    "topic": "hypnos",
+    "level": 4,
+    "question": "Hypnos was the god of what?",
+    "options": [
+      "Thunder",
+      "Gardens",
+      "Sleep",
+      "Laughter"
+    ],
+    "answer": "Sleep",
+    "explanation": "The word 'hypnosis' comes from his name. He lived in the Underworld, where the Sun never shines.",
+    "say": "Hypnos: HIP-noss",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-005",
+    "subject": "gods",
+    "topic": "hecate",
+    "level": 4,
+    "question": "Which goddess of magic carried two burning torches?",
+    "options": [
+      "Hebe",
+      "Hecate",
+      "Iris",
+      "Nemesis"
+    ],
+    "answer": "Hecate",
+    "explanation": "Hecate was also the goddess of crossroads, where paths meet. She is often shown with dogs.",
+    "say": "Hecate: HEK-uh-tee",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-006",
+    "subject": "gods",
+    "topic": "eos",
+    "level": 4,
+    "question": "What did the goddess Eos bring each morning?",
+    "options": [
+      "The dew",
+      "The birds",
+      "The dawn",
+      "The wind"
+    ],
+    "answer": "The dawn",
+    "explanation": "Eos opened the gates of heaven so that her brother Helios, the Sun, could drive out.",
+    "say": "Eos: EE-oss",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-007",
+    "subject": "gods",
+    "topic": "hermes",
+    "level": 4,
+    "question": "Hermes carried a special staff. Which animals were twisted around it?",
+    "options": [
+      "Two lizards",
+      "Two eels",
+      "Two dragons",
+      "Two snakes"
+    ],
+    "answer": "Two snakes",
+    "explanation": "The staff is called a caduceus. Some pictures show it with a pair of wings at the top.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-008",
+    "subject": "gods",
+    "topic": "triton",
+    "level": 4,
+    "question": "What did Poseidon's son Triton blow like a trumpet to calm the waves?",
+    "options": [
+      "A conch shell",
+      "A bull's horn",
+      "A hollow reed",
+      "A whale bone"
+    ],
+    "answer": "A conch shell",
+    "explanation": "A conch is a big, curly seashell. Triton had the body of a man and the tail of a fish.",
+    "say": "Triton: TRY-ton",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-009",
+    "subject": "gods",
+    "topic": "hephaestus",
+    "level": 4,
+    "question": "What did Hephaestus have to help him in his workshop?",
+    "options": [
+      "A team of clever monkeys",
+      "Helpers made of gold",
+      "Ghosts from the Underworld",
+      "An army of giant ants"
+    ],
+    "answer": "Helpers made of gold",
+    "explanation": "They looked like real girls and could think and talk. They were a bit like robots, in a story over 2,500 years old.",
+    "say": "Hephaestus: hih-FEE-stuss",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l4-010",
+    "subject": "gods",
+    "topic": "nemesis",
+    "level": 4,
+    "question": "The goddess Nemesis punished people for being too what?",
+    "options": [
+      "Proud",
+      "Sleepy",
+      "Shy",
+      "Curious"
+    ],
+    "answer": "Proud",
+    "explanation": "She dealt with people who thought they were better than the gods. Today, a 'nemesis' is someone's great enemy.",
+    "say": "Nemesis: NEM-uh-siss",
+    "checkBy": null
+  }
+]

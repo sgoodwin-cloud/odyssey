@@ -46,5 +46,121 @@
     "answer": "A laurel tree",
     "explanation": "Apollo wore laurel leaves afterwards to remember her. Laurel wreaths became a prize for winners.",
     "checkBy": null
+  },
+  {
+    "id": "tales-l3-004",
+    "subject": "tales",
+    "topic": "orpheus",
+    "level": 3,
+    "question": "Orpheus went to the Underworld to bring back his wife Eurydice. What was he told not to do on the way out?",
+    "options": [
+      "Sing to her",
+      "Hold her hand",
+      "Say her name",
+      "Look back at her"
+    ],
+    "answer": "Look back at her",
+    "explanation": "He turned round too soon, so she had to stay. His music had charmed even Hades.",
+    "say": "Eurydice: yoo-RID-iss-ee",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-005",
+    "subject": "tales",
+    "topic": "tantalus",
+    "level": 3,
+    "question": "Tantalus stood in water under a fruit tree in the Underworld. What happened when he tried to eat or drink?",
+    "options": [
+      "The fruit and water moved away",
+      "The fruit and water turned to ice",
+      "The fruit and water tasted of mud",
+      "The fruit and water caught fire"
+    ],
+    "answer": "The fruit and water moved away",
+    "explanation": "This was his punishment from the gods. The word 'tantalising' comes from his name.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-006",
+    "subject": "tales",
+    "topic": "charon",
+    "level": 3,
+    "question": "What did the ferryman Charon need before he would take someone across the river to the Underworld?",
+    "options": [
+      "A song",
+      "A coin",
+      "A loaf of bread",
+      "A secret password"
+    ],
+    "answer": "A coin",
+    "explanation": "Some Greeks buried people with a coin, so that they could pay for the journey.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-007",
+    "subject": "tales",
+    "topic": "midas",
+    "level": 3,
+    "question": "King Midas said that Apollo should have lost a music contest. What did Apollo give him as a punishment?",
+    "options": [
+      "A pig's nose",
+      "A lion's tail",
+      "A donkey's ears",
+      "A goat's beard"
+    ],
+    "answer": "A donkey's ears",
+    "explanation": "Midas tried to hide them. His secret got out when reeds began to whisper it in the wind.",
+    "say": "Midas: MY-dus",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-008",
+    "subject": "tales",
+    "topic": "baucis-and-philemon",
+    "level": 3,
+    "question": "Baucis and Philemon were kind to two poor travellers, who were really gods in disguise. Which gods?",
+    "options": [
+      "Hades and Poseidon",
+      "Apollo and Ares",
+      "Pan and Dionysus",
+      "Zeus and Hermes"
+    ],
+    "answer": "Zeus and Hermes",
+    "explanation": "Nobody else in town would let them in. When the kind old couple died, they became two trees growing side by side.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-009",
+    "subject": "tales",
+    "topic": "phaethon",
+    "level": 3,
+    "question": "Phaethon begged his father, the sun god, to let him try something. It went badly wrong. What was it?",
+    "options": [
+      "Wearing the Sun's crown",
+      "Driving the Sun's chariot",
+      "Painting the sky at sunset",
+      "Waking up all the stars"
+    ],
+    "answer": "Driving the Sun's chariot",
+    "explanation": "He couldn't control the horses. They flew too high and the Earth froze, then too low and it burned.",
+    "say": "Phaethon: FAY-uh-thun",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-010",
+    "subject": "tales",
+    "topic": "arion",
+    "level": 3,
+    "question": "The musician Arion jumped into the sea to escape from robbers on his ship. Which animal carried him to land?",
+    "options": [
+      "A turtle",
+      "A seal",
+      "A dolphin",
+      "A whale"
+    ],
+    "answer": "A dolphin",
+    "explanation": "He asked to sing one last song before he jumped. In the story, dolphins came to listen to his music.",
+    "say": "Arion: uh-RY-un",
+    "checkBy": null
   }
 ]
