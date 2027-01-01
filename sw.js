@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // Raise VERSION here and in js/version.js on every release.
-const VERSION = '0.5.0';
+const VERSION = '0.6.0';
 
 // Other apps can share this web address, so only touch caches with this prefix.
 const PREFIX = 'odyssey-';
@@ -9,10 +9,16 @@ const CACHE = PREFIX + VERSION;
 const FILES = [
   'index.html',
   'manifest.webmanifest',
+  'cards/ariadne.webp',
   'cards/athena.webp',
   'cards/cerberus.webp',
+  'cards/hades.webp',
   'cards/hera.webp',
+  'cards/hermes.webp',
+  'cards/hydra.webp',
   'cards/minotaur.webp',
+  'cards/poseidon.webp',
+  'cards/theseus.webp',
   'cards/zeus.webp',
   'css/app.css',
   'css/theme.css',
