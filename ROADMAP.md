@@ -37,7 +37,7 @@ Until Milestone 2 there is no map, so stops are a set run through the four topic
 - [ ] Extra islands for a player short of laurels
 - [ ] The Minotaur
 - [ ] Patron god
-- [ ] The first 12 myth cards, the collection book and the family tree
+- [ ] The first 12 myth cards, the collection book and the family tree (started early: a Cards tab with five pictures)
 - [ ] Write the 120 questions for Sea 2
 
 **Done when:** the first sea can be played from harbour to Minotaur on a phone, a tablet and a computer.

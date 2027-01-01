@@ -2,7 +2,7 @@
 
 **Status:** ready to build
 **Built from:** Up the Leagues v0.13.0 (commit `b8d4d8e`)
-**Last updated:** 30 December 2026
+**Last updated:** 1 January 2027
 
 This is the single source of truth for what the app does. Update it when a decision changes, and never paste app code into it. What to build next is in `ROADMAP.md`, the reasons behind decisions are in `DECISIONS.md`, and where things stand is in `STATUS.md`.
 
@@ -158,6 +158,8 @@ Sealing a neck earns drachmas but no laurels, so there's no reason to get things
 - Any cards left over when the monster is beaten join the choices in the next sea, so none can be missed for good.
 - Cards fill a collection book. The gods also fill in a **family tree**, which starts as blank outlines.
 
+**Before cards can be earned** (until Milestone 2), the Cards tab shows all 12 cards for the Sea of Crete, with just a picture and a name. A card with no picture yet shows a placeholder.
+
 **Cards teach as well as reward.** Some stories contain answers to questions in later stops, so reading them pays off.
 
 **Cards for the Sea of Crete**
@@ -203,13 +205,13 @@ Sealing a neck earns drachmas but no laurels, so there's no reason to get things
 
 ## 9. Look, words and reading level
 
-- **Look:** inspired by Greek pottery, with black figures on terracotta, cream and deep sea blue. Cards use simple drawn silhouettes. All art is original.
+- **Look:** inspired by Greek pottery, with black figures on terracotta, cream and deep sea blue. Cards use black figures with fine cream lines on plain terracotta, and the monster's gold card adds gold. All art is original.
 - **Monsters** should be dramatic but not gory. Battles are about outwitting them.
 - **Reading level:** short sentences and everyday words. Explain any unusual word where it's used.
 - **Names:** Greek names are hard to read, so a question or card can carry an optional `say` field, such as "Cronus: KROH-nuss". It shows after the question is answered, so it never gives the answer away. Check each one before adding it.
 - **Greek names, not Roman:** Heracles rather than Hercules, with the Roman name in the explanation where it helps.
 - **Content:** keep the myths suitable for a primary school library. Leave out the sexual and most violent parts.
-- **Screens:** three tabs. Voyage is for playing, Topics shows how well each one is known, and Settings holds the captain's name, backups, signing in and updates, so the player's screen stays clear.
+- **Screens:** four tabs. Voyage is for playing, Cards shows the myth cards, Topics shows how well each one is known, and Settings holds the captain's name, backups, signing in and updates, so the player's screen stays clear.
 - **The Hydra** in its den grows a neck for each head still to beat, up to seven.
 - **Difficulty** is always shown with a word as well as a colour.
 
@@ -260,6 +262,10 @@ Space has enough for Urania's Isle.
 5. A parent reviews the pack before it goes live.
 
 Where versions of a myth disagree, avoid the question or word it as "in the best-known story". Avoid questions whose answer appears in another question at the same level and topic.
+
+### Card pictures
+
+Each picture is a 640-pixel square WebP with no hidden photo details, saved as `cards/<id>.webp`. The list of cards is in `js/theme/cards.js`, and how to add a picture is explained at the top. To replace a picture, save the new one under the same name and raise the version.
 
 ### Saved data
 

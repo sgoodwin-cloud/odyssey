@@ -51,6 +51,9 @@ for (const [device, width, height] of [['small phone', 320, 568], ['tablet', 820
       return content.scrollWidth <= content.clientWidth;
     });
     expect(await fits()).toBe(true);
+    await openTab(page, 'Cards');
+    await expect(page.locator('.myth-card')).toHaveCount(12);
+    expect(await fits()).toBe(true);
     await openTab(page, 'Topics');
     await expect(page.locator('#topic-list li')).toHaveCount(4);
     expect(await fits()).toBe(true);

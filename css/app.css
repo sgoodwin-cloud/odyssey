@@ -273,6 +273,39 @@ h1:focus { outline: none; }
 .feedback .say { margin-top: 0.375rem; color: var(--ink-soft); }
 .feedback .rematch-news { margin-top: 0.625rem; font-weight: 700; }
 
+/* Myth cards */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.myth-card {
+  overflow: hidden;
+  border: 3px solid var(--figure);
+  border-radius: 0.75rem;
+  background: var(--figure);
+  color: var(--detail);
+  text-align: center;
+}
+
+.myth-card.gold { border-color: var(--accent); }
+.myth-card h2 { margin: 0; padding: 0.5rem; font-size: 1.0625rem; }
+.myth-card p { margin: -0.5rem 0 0; padding: 0 0.5rem 0.5rem; color: var(--accent); font-size: 0.875rem; font-weight: 700; }
+.myth-picture { display: block; width: 100%; height: auto; aspect-ratio: 1; background: var(--clay); }
+
+.myth-picture.to-come {
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: var(--page);
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
 /* Backup */
 .backup { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
 .backup .status:empty, #rename-status:empty { display: none; }
@@ -412,6 +445,7 @@ h1:focus { outline: none; }
   .content { padding-top: 2rem; }
   .next-stop .primary, .den .primary { width: auto; min-width: 14rem; }
   .stop, .panel { padding: 2rem; }
+  .card-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .tabs { order: 0; justify-content: center; border-top: 0; border-bottom: 1px solid var(--line); }
   .tabs button { flex: 0 1 10rem; border-top: 0; border-bottom: 4px solid transparent; }
   .tabs button[aria-current] { border-bottom-color: var(--main); }

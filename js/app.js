@@ -1,6 +1,7 @@
 import { handOver, startBackup } from './backup.js';
 import { openStore } from './engine/store.js';
 import { startCaptain } from './captain.js';
+import { showCards } from './cards.js';
 import { startGame } from './game.js';
 import { startInstall } from './install.js';
 import { loadQuestions } from './packs.js';
@@ -63,6 +64,7 @@ async function start() {
     return;
   }
   await startCaptain(store);
+  showCards();
   startTabs();
   $('tabs').hidden = false;
   try {
