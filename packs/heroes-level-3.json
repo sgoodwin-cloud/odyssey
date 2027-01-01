@@ -163,5 +163,172 @@
     "explanation": "His father was the king of Athens. Moving the rock proved that Theseus was strong enough to go and find him.",
     "say": "Theseus: THEE-see-us",
     "checkBy": null
+  },
+  {
+    "id": "heroes-l3-011",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 3,
+    "question": "Which nymph kept Odysseus on her island for seven years?",
+    "options": [
+      "Calypso",
+      "Echo",
+      "Daphne",
+      "Thetis"
+    ],
+    "answer": "Calypso",
+    "explanation": "She wanted him to stay for ever, but he missed his home. In the end, the gods told her to let him go.",
+    "say": "Calypso: kuh-LIP-soh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-012",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 3,
+    "question": "Which king was the leader of the whole Greek army at Troy?",
+    "options": [
+      "Priam",
+      "Agamemnon",
+      "Minos",
+      "Midas"
+    ],
+    "answer": "Agamemnon",
+    "explanation": "He was the king of Mycenae. The war began when his brother Menelaus lost his wife.",
+    "say": "Agamemnon: ag-uh-MEM-non",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-013",
+    "subject": "heroes",
+    "topic": "perseus",
+    "level": 3,
+    "question": "After his adventures, Perseus gave the head of Medusa to a goddess. Who was she?",
+    "options": [
+      "Hera",
+      "Athena",
+      "Demeter",
+      "Artemis"
+    ],
+    "answer": "Athena",
+    "explanation": "She wore it as part of her armour. She had lent Perseus the shiny shield that helped him to win.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-014",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 3,
+    "question": "Cassandra, a princess of Troy, could see the future. What was the problem?",
+    "options": [
+      "She spoke only in rhymes",
+      "She forgot what she saw",
+      "She could only whisper",
+      "Nobody believed her"
+    ],
+    "answer": "Nobody believed her",
+    "explanation": "The god Apollo had cursed her. She was always right, but people would not listen.",
+    "say": "Cassandra: kuh-SAN-druh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-015",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 3,
+    "question": "When Troy was burning, who did the hero Aeneas carry out on his back?",
+    "options": [
+      "His father",
+      "His teacher",
+      "His sister",
+      "His king"
+    ],
+    "answer": "His father",
+    "explanation": "The Romans told stories of how he sailed to Italy. They believed that his family went on to start Rome.",
+    "say": "Aeneas: ih-NEE-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-016",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 3,
+    "question": "The sun god Helios lent Heracles something strange to sail across the ocean in. What was it?",
+    "options": [
+      "A giant shoe",
+      "A silver spoon",
+      "A golden cup",
+      "A hollow egg"
+    ],
+    "answer": "A golden cup",
+    "explanation": "Helios used it himself every night, to float back to the east after sunset.",
+    "say": "Helios: HEE-lee-oss",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-017",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 3,
+    "question": "Where was the Golden Fleece kept before Jason took it?",
+    "options": [
+      "Locked in a silver chest",
+      "Hanging on an oak tree",
+      "Buried under a temple",
+      "Spread on a royal bed"
+    ],
+    "answer": "Hanging on an oak tree",
+    "explanation": "The tree was in a wood that was sacred to Ares, the god of war.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-018",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 3,
+    "question": "A nasty robber called Procrustes forced travellers to fit something exactly. What was it?",
+    "options": [
+      "A boat",
+      "A chair",
+      "A cupboard",
+      "A bed"
+    ],
+    "answer": "A bed",
+    "explanation": "If they were too short, he stretched them. Theseus put a stop to him on his way to Athens.",
+    "say": "Procrustes: proh-KRUSS-teez",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-019",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 3,
+    "question": "Princess Nausicaa found Odysseus after he was shipwrecked. Why had she gone to the shore?",
+    "options": [
+      "To catch fish",
+      "To collect shells",
+      "To wash clothes",
+      "To paint a picture"
+    ],
+    "answer": "To wash clothes",
+    "explanation": "The sound of her friends playing woke him up. Her family helped him to get home at last.",
+    "say": "Nausicaa: naw-SIK-ee-uh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l3-020",
+    "subject": "heroes",
+    "topic": "bellerophon",
+    "level": 3,
+    "question": "Bellerophon tried to fly Pegasus all the way up to Mount Olympus. What went wrong?",
+    "options": [
+      "A fly stung Pegasus",
+      "Pegasus fell asleep",
+      "His wings melted",
+      "It was too dark to see"
+    ],
+    "answer": "A fly stung Pegasus",
+    "explanation": "Zeus had sent the fly. Bellerophon fell back to Earth, but Pegasus carried on and went to live with the gods.",
+    "checkBy": null
   }
 ]

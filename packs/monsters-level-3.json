@@ -165,5 +165,171 @@
     "answer": "A spring of water",
     "explanation": "The most famous spring was on Mount Helicon, home of the Muses. Its name means 'horse spring'.",
     "checkBy": null
+  },
+  {
+    "id": "monsters-l3-011",
+    "subject": "monsters",
+    "topic": "talos",
+    "level": 3,
+    "question": "The bronze man Talos had one weak spot. Where was it?",
+    "options": [
+      "His elbow",
+      "His nose",
+      "His ankle",
+      "His thumb"
+    ],
+    "answer": "His ankle",
+    "explanation": "The princess Medea used her magic to beat him, so that Jason's ship could land on Crete.",
+    "say": "Talos: TAY-loss",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-012",
+    "subject": "monsters",
+    "topic": "furies",
+    "level": 3,
+    "question": "The Furies were frightening goddesses from the Underworld. Who did they chase?",
+    "options": [
+      "People who were lost",
+      "People who had done wrong",
+      "People who told jokes",
+      "People who had gold"
+    ],
+    "answer": "People who had done wrong",
+    "explanation": "They punished crimes such as breaking a solemn promise. Their Greek name is the Erinyes.",
+    "say": "Erinyes: ih-RIN-ee-eez",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-013",
+    "subject": "monsters",
+    "topic": "mares-of-diomedes",
+    "level": 3,
+    "question": "Heracles had to catch four horses that belonged to King Diomedes. What was frightening about them?",
+    "options": [
+      "They breathed out ice",
+      "They ate people",
+      "They were invisible",
+      "They had human faces"
+    ],
+    "answer": "They ate people",
+    "explanation": "The king used to feed his guests to them. Heracles brought them back to King Eurystheus.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-014",
+    "subject": "monsters",
+    "topic": "cercopes",
+    "level": 3,
+    "question": "The Cercopes were cheeky brothers who played tricks. In one story, what did Zeus turn them into?",
+    "options": [
+      "Magpies",
+      "Foxes",
+      "Monkeys",
+      "Kittens"
+    ],
+    "answer": "Monkeys",
+    "explanation": "They even tried to trick Heracles. A group of real monkeys has a scientific name that comes from theirs.",
+    "say": "Cercopes: sur-KOH-peez",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-015",
+    "subject": "monsters",
+    "topic": "giants",
+    "level": 3,
+    "question": "Two giant brothers wanted to attack the gods on Mount Olympus. How did they plan to reach them?",
+    "options": [
+      "By piling up mountains",
+      "By riding on eagles",
+      "By building a long ladder",
+      "By jumping from the Moon"
+    ],
+    "answer": "By piling up mountains",
+    "explanation": "Their names were Otus and Ephialtes. People still say 'piling Pelion on Ossa', after two of the mountains.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-016",
+    "subject": "monsters",
+    "topic": "proteus",
+    "level": 3,
+    "question": "Proteus was an old sea god who knew the future. Why was he so hard to catch?",
+    "options": [
+      "He could run on water",
+      "He was as small as an ant",
+      "He only came out at night",
+      "He kept changing shape"
+    ],
+    "answer": "He kept changing shape",
+    "explanation": "If you held on until he stopped, he had to answer your question. The word 'protean' means always changing.",
+    "say": "Proteus: PROH-tee-us",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-017",
+    "subject": "monsters",
+    "topic": "cerberus",
+    "level": 3,
+    "question": "In one story, how did a traveller get past the dog Cerberus?",
+    "options": [
+      "By throwing him a stick",
+      "By giving him a honey cake",
+      "By wearing a lion mask",
+      "By tickling his tummy"
+    ],
+    "answer": "By giving him a honey cake",
+    "explanation": "The cake had special herbs in it, and they sent him to sleep.",
+    "say": "Cerberus: SUR-ber-us",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-018",
+    "subject": "monsters",
+    "topic": "griffins",
+    "level": 3,
+    "question": "What were griffins said to guard?",
+    "options": [
+      "Books",
+      "Honey",
+      "Bridges",
+      "Gold"
+    ],
+    "answer": "Gold",
+    "explanation": "A one-eyed people called the Arimaspians kept trying to steal it from them.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-019",
+    "subject": "monsters",
+    "topic": "hydra",
+    "level": 3,
+    "question": "What did Heracles do with the poisonous blood of the Hydra?",
+    "options": [
+      "He poured it into the sea",
+      "He painted his shield with it",
+      "He dipped his arrows in it",
+      "He gave it to the king"
+    ],
+    "answer": "He dipped his arrows in it",
+    "explanation": "He used the poisoned arrows in some of his later labours.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-020",
+    "subject": "monsters",
+    "topic": "horses-of-achilles",
+    "level": 3,
+    "question": "Achilles had a horse called Xanthus. What did Xanthus do during the Trojan War?",
+    "options": [
+      "He spoke to Achilles",
+      "He grew golden wings",
+      "He swam home to Greece",
+      "He learned to fire a bow"
+    ],
+    "answer": "He spoke to Achilles",
+    "explanation": "The goddess Hera gave him a voice for a moment. He and his brother Balius could never die.",
+    "say": "Xanthus: ZAN-thuss",
+    "checkBy": null
   }
 ]

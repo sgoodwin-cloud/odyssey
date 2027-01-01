@@ -159,5 +159,172 @@
     "answer": "A thread",
     "explanation": "One Fate spun the thread of life, one measured it and one cut it. Even the gods had to respect them.",
     "checkBy": null
+  },
+  {
+    "id": "gods-l3-011",
+    "subject": "gods",
+    "topic": "cyclopes",
+    "level": 3,
+    "question": "Who made the thunderbolts that Zeus threw?",
+    "options": [
+      "The Fates",
+      "The Centaurs",
+      "The Satyrs",
+      "The Cyclopes"
+    ],
+    "answer": "The Cyclopes",
+    "explanation": "They were three one-eyed brothers. They also made Poseidon's trident.",
+    "say": "Cyclopes: sy-KLOH-peez",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-012",
+    "subject": "gods",
+    "topic": "amalthea",
+    "level": 3,
+    "question": "When baby Zeus was hidden on Crete, which animal gave him milk?",
+    "options": [
+      "A cow",
+      "A sheep",
+      "A goat",
+      "A horse"
+    ],
+    "answer": "A goat",
+    "explanation": "In some stories the goat was called Amalthea. In others, that was the name of the nymph who owned it.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-013",
+    "subject": "gods",
+    "topic": "titans",
+    "level": 3,
+    "question": "How long did the war between the Titans and the Olympian gods last?",
+    "options": [
+      "One day",
+      "A hundred years",
+      "Seven weeks",
+      "Ten years"
+    ],
+    "answer": "Ten years",
+    "explanation": "Zeus and his side won. Most of the Titans were locked up in Tartarus, a deep pit below the Underworld.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-014",
+    "subject": "gods",
+    "topic": "hera",
+    "level": 3,
+    "question": "One of Hera's sons sent her a golden chair as a trick. What happened when she sat on it?",
+    "options": [
+      "It flew into the sky",
+      "It tipped her into a lake",
+      "She couldn't get up again",
+      "She turned into gold"
+    ],
+    "answer": "She couldn't get up again",
+    "explanation": "He was angry because she had thrown him out of Olympus when he was a baby. The other gods begged him to let her go.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-015",
+    "subject": "gods",
+    "topic": "asclepius",
+    "level": 3,
+    "question": "What was Asclepius the god of?",
+    "options": [
+      "Medicine",
+      "Cooking",
+      "Thunder",
+      "Money"
+    ],
+    "answer": "Medicine",
+    "explanation": "He carried a staff with one snake wrapped around it. It's still used as a symbol by doctors today.",
+    "say": "Asclepius: uh-SKLEE-pee-us",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-016",
+    "subject": "gods",
+    "topic": "selene",
+    "level": 3,
+    "question": "Helios drove the Sun across the sky. What did his sister Selene drive?",
+    "options": [
+      "The rain",
+      "The Moon",
+      "The stars",
+      "The clouds"
+    ],
+    "answer": "The Moon",
+    "explanation": "She was often shown with a crescent moon on her head. Helios had another sister, Eos, who brought the dawn.",
+    "say": "Selene: sih-LEE-nee",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-017",
+    "subject": "gods",
+    "topic": "athena",
+    "level": 3,
+    "question": "The Parthenon is a famous old temple in Athens. Which goddess was it built for?",
+    "options": [
+      "Artemis",
+      "Hestia",
+      "Athena",
+      "Aphrodite"
+    ],
+    "answer": "Athena",
+    "explanation": "It stands on a hill called the Acropolis, and you can still visit it. It was built almost 2,500 years ago.",
+    "say": "Parthenon: PAR-thuh-non",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-018",
+    "subject": "gods",
+    "topic": "uranus",
+    "level": 3,
+    "question": "Which planet is named after the Greek god of the sky?",
+    "options": [
+      "Uranus",
+      "Jupiter",
+      "Mercury",
+      "Mars"
+    ],
+    "answer": "Uranus",
+    "explanation": "He was the father of the Titans. Most of the other planets have Roman names.",
+    "say": "Uranus: yoo-RAY-nus",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-019",
+    "subject": "gods",
+    "topic": "boreas",
+    "level": 3,
+    "question": "Boreas was the god of the north wind. Which season did he bring?",
+    "options": [
+      "Spring",
+      "Winter",
+      "Summer",
+      "Autumn"
+    ],
+    "answer": "Winter",
+    "explanation": "Each of the main winds had its own god. Zephyrus was the gentle west wind.",
+    "say": "Boreas: BOR-ee-us",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l3-020",
+    "subject": "gods",
+    "topic": "hebe",
+    "level": 3,
+    "question": "What was Hebe the goddess of?",
+    "options": [
+      "Luck",
+      "Wisdom",
+      "Fire",
+      "Youth"
+    ],
+    "answer": "Youth",
+    "explanation": "Hebe was a daughter of Zeus and Hera, and she poured the gods' drinks. She married Heracles when he joined the gods.",
+    "say": "Hebe: HEE-bee",
+    "checkBy": null
   }
 ]

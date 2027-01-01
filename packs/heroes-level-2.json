@@ -163,5 +163,172 @@
     "answer": "It had golden antlers",
     "explanation": "The deer belonged to the goddess Artemis, so Heracles had to catch it without hurting it.",
     "checkBy": null
+  },
+  {
+    "id": "heroes-l2-011",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 2,
+    "question": "When Heracles was a baby, what did he grab with his bare hands in his cot?",
+    "options": [
+      "Two spiders",
+      "Two wolves",
+      "Two swords",
+      "Two snakes"
+    ],
+    "answer": "Two snakes",
+    "explanation": "The goddess Hera had sent them to hurt him. He was already much stronger than any other baby.",
+    "say": "Heracles: HERR-uh-kleez",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-012",
+    "subject": "heroes",
+    "topic": "achilles",
+    "level": 2,
+    "question": "What was special about Thetis, the mother of Achilles?",
+    "options": [
+      "She was a sea nymph",
+      "She was a Cyclops",
+      "She was a famous archer",
+      "She was a talking owl"
+    ],
+    "answer": "She was a sea nymph",
+    "explanation": "His father was a human king called Peleus. Many gods came to his parents' wedding.",
+    "say": "Thetis: THEE-tiss",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-013",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 2,
+    "question": "What did Theseus use to find his way back out of the Labyrinth?",
+    "options": [
+      "A trail of pebbles",
+      "A ball of thread",
+      "A drawing of the maze",
+      "A clever dog"
+    ],
+    "answer": "A ball of thread",
+    "explanation": "He unrolled it on the way in, then followed it back to the door.",
+    "say": "Theseus: THEE-see-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-014",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 2,
+    "question": "Who was said to be the most beautiful woman in the world?",
+    "options": [
+      "Atalanta",
+      "Medea",
+      "Helen",
+      "Circe"
+    ],
+    "answer": "Helen",
+    "explanation": "She was the daughter of Zeus. Her face was later said to have 'launched a thousand ships', because so many sailed to Troy to bring her back.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-015",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 2,
+    "question": "What was the name of the son of Odysseus and Penelope?",
+    "options": [
+      "Patroclus",
+      "Hector",
+      "Icarus",
+      "Telemachus"
+    ],
+    "answer": "Telemachus",
+    "explanation": "He was a baby when his father left for Troy. When he grew up, he went out to look for him.",
+    "say": "Telemachus: tuh-LEM-uh-kuss",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-016",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 2,
+    "question": "Theseus became the king of which famous city?",
+    "options": [
+      "Sparta",
+      "Athens",
+      "Troy",
+      "Thebes"
+    ],
+    "answer": "Athens",
+    "explanation": "He was brought up by his mother in another town, and had many adventures on the way to meet his father.",
+    "say": "Theseus: THEE-see-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-017",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 2,
+    "question": "Which princess used her magic to help Jason win the Golden Fleece?",
+    "options": [
+      "Andromeda",
+      "Ariadne",
+      "Medea",
+      "Helen"
+    ],
+    "answer": "Medea",
+    "explanation": "Her father was the king who owned the fleece. She sailed away with Jason afterwards.",
+    "say": "Medea: mih-DEE-uh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-018",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 2,
+    "question": "Which hero, famous for his strength, joined Jason's crew?",
+    "options": [
+      "Heracles",
+      "Hector",
+      "Achilles",
+      "Odysseus"
+    ],
+    "answer": "Heracles",
+    "explanation": "He was left behind early on, because he was still looking for a missing friend called Hylas.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-019",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 2,
+    "question": "What happened to some of Odysseus's men when they ate the lotus plant?",
+    "options": [
+      "They turned bright green",
+      "They could see in the dark",
+      "They grew taller than trees",
+      "They forgot about going home"
+    ],
+    "answer": "They forgot about going home",
+    "explanation": "They only wanted to stay and eat more. Odysseus had to drag them back to the ship.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-020",
+    "subject": "heroes",
+    "topic": "perseus",
+    "level": 2,
+    "question": "Even after she was beaten, the head of Medusa could turn people to stone. What was it carried in to keep everyone safe?",
+    "options": [
+      "A glass bottle",
+      "A golden helmet",
+      "A special bag",
+      "A wooden barrel"
+    ],
+    "answer": "A special bag",
+    "explanation": "The bag was called a kibisis, and it was a gift from the goddess Athena.",
+    "say": "Medusa: mih-DYOO-zuh",
+    "checkBy": null
   }
 ]

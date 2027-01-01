@@ -162,5 +162,172 @@
     "answer": "Fire",
     "explanation": "The princess Medea gave Jason a magic potion to rub on his skin, so the flames could not burn him.",
     "checkBy": null
+  },
+  {
+    "id": "monsters-l2-011",
+    "subject": "monsters",
+    "topic": "minotaur",
+    "level": 2,
+    "question": "On which island did the Minotaur live?",
+    "options": [
+      "Ithaca",
+      "Cyprus",
+      "Crete",
+      "Delos"
+    ],
+    "answer": "Crete",
+    "explanation": "King Minos kept it in the Labyrinth there. Crete is the largest of the Greek islands.",
+    "say": "Minotaur: MY-nuh-tor",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-012",
+    "subject": "monsters",
+    "topic": "chimera",
+    "level": 2,
+    "question": "Which hero rode a winged horse to fight the fire-breathing Chimera?",
+    "options": [
+      "Jason",
+      "Achilles",
+      "Odysseus",
+      "Bellerophon"
+    ],
+    "answer": "Bellerophon",
+    "explanation": "He attacked from the air. The king who sent him had hoped that the Chimera would win.",
+    "say": "Chimera: ky-MEER-uh",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-013",
+    "subject": "monsters",
+    "topic": "cyclops",
+    "level": 2,
+    "question": "What did Odysseus tell the Cyclops his name was?",
+    "options": [
+      "Nobody",
+      "Heracles",
+      "Poseidon",
+      "Captain"
+    ],
+    "answer": "Nobody",
+    "explanation": "When the Cyclops shouted that 'Nobody' had hurt him, his neighbours didn't come to help.",
+    "say": "Cyclops: SY-klops",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-014",
+    "subject": "monsters",
+    "topic": "cerberus",
+    "level": 2,
+    "question": "For his last labour, what did Heracles have to do with the dog Cerberus?",
+    "options": [
+      "Teach him to guard sheep",
+      "Bring him up from the Underworld",
+      "Give him a bath in the sea",
+      "Chase him to the top of Olympus"
+    ],
+    "answer": "Bring him up from the Underworld",
+    "explanation": "He had to show Cerberus to the king. In many stories, the dog went safely home afterwards.",
+    "say": "Cerberus: SUR-ber-us",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-015",
+    "subject": "monsters",
+    "topic": "nereids",
+    "level": 2,
+    "question": "Where did the nymphs called Nereids live?",
+    "options": [
+      "In the clouds",
+      "In the sea",
+      "Inside volcanoes",
+      "Under bridges"
+    ],
+    "answer": "In the sea",
+    "explanation": "There were fifty of them, and they were all sisters. They often travelled with Poseidon.",
+    "say": "Nereids: NEER-ee-idz",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-016",
+    "subject": "monsters",
+    "topic": "dryads",
+    "level": 2,
+    "question": "Dryads were nymphs who belonged to what?",
+    "options": [
+      "Rocks",
+      "Lamps",
+      "Snow",
+      "Trees"
+    ],
+    "answer": "Trees",
+    "explanation": "Some dryads were tied to one special tree. If the tree died, the nymph died too.",
+    "say": "Dryad: DRY-ad",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-017",
+    "subject": "monsters",
+    "topic": "hydra",
+    "level": 2,
+    "question": "Where did the many-headed Hydra have its den?",
+    "options": [
+      "On a snowy mountain",
+      "Under a busy city",
+      "By a swampy lake",
+      "In a sandy desert"
+    ],
+    "answer": "By a swampy lake",
+    "explanation": "The place was called Lerna. The air there was poisonous, so Heracles covered his nose and mouth.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-018",
+    "subject": "monsters",
+    "topic": "erymanthian-boar",
+    "level": 2,
+    "question": "Heracles carried a dangerous animal back alive on his shoulder. Which animal was it?",
+    "options": [
+      "A wild boar",
+      "A crocodile",
+      "A giant rat",
+      "A polar bear"
+    ],
+    "answer": "A wild boar",
+    "explanation": "He chased the boar into deep snow, where it got too tired to run.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-019",
+    "subject": "monsters",
+    "topic": "hydra",
+    "level": 2,
+    "question": "While Heracles was fighting the Hydra, Hera sent another creature to get in his way. What was it?",
+    "options": [
+      "A giant spider",
+      "A giant frog",
+      "A giant owl",
+      "A giant crab"
+    ],
+    "answer": "A giant crab",
+    "explanation": "Heracles squashed it under his foot. Hera put it in the sky as the group of stars called Cancer.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-020",
+    "subject": "monsters",
+    "topic": "scorpion",
+    "level": 2,
+    "question": "The hunter Orion said he could beat any animal on Earth. Which creature was sent to stop him?",
+    "options": [
+      "A giant scorpion",
+      "A giant eagle",
+      "A giant wolf",
+      "A giant bee"
+    ],
+    "answer": "A giant scorpion",
+    "explanation": "Both of them became groups of stars. When Scorpius rises, Orion sets, as if he is still running away.",
+    "say": "Orion: uh-RY-un",
+    "checkBy": null
   }
 ]

@@ -11,14 +11,14 @@
     "subject": "gods",
     "group": "myth",
     "level": 2,
-    "count": 10
+    "count": 20
   },
   {
     "file": "gods-level-3.json",
     "subject": "gods",
     "group": "myth",
     "level": 3,
-    "count": 10
+    "count": 20
   },
   {
     "file": "gods-level-4.json",
@@ -39,14 +39,14 @@
     "subject": "monsters",
     "group": "myth",
     "level": 2,
-    "count": 10
+    "count": 20
   },
   {
     "file": "monsters-level-3.json",
     "subject": "monsters",
     "group": "myth",
     "level": 3,
-    "count": 10
+    "count": 20
   },
   {
     "file": "monsters-level-4.json",
@@ -67,14 +67,14 @@
     "subject": "heroes",
     "group": "myth",
     "level": 2,
-    "count": 10
+    "count": 20
   },
   {
     "file": "heroes-level-3.json",
     "subject": "heroes",
     "group": "myth",
     "level": 3,
-    "count": 10
+    "count": 20
   },
   {
     "file": "heroes-level-4.json",
@@ -95,14 +95,14 @@
     "subject": "tales",
     "group": "myth",
     "level": 2,
-    "count": 10
+    "count": 20
   },
   {
     "file": "tales-level-3.json",
     "subject": "tales",
     "group": "myth",
     "level": 3,
-    "count": 10
+    "count": 20
   },
   {
     "file": "tales-level-4.json",

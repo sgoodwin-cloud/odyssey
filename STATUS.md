@@ -3,7 +3,7 @@
 Update this at the end of every session. Keep it short, and replace old text instead of adding to it.
 
 **Last updated:** 1 January 2027
-**Version:** 0.4.0
+**Version:** 0.5.0
 **Milestone:** 1, first of two releases live. Card pictures and questions from Milestone 2 started early
 
 ## Where things are
@@ -16,7 +16,7 @@ Sync is switched off in `js/online-config.js`. Leave it off until the `odyssey` 
 
 Version 0.3.0 adds a Cards tab with the 12 Sea of Crete cards. Zeus, Hera, Athena, Cerberus and the Minotaur have pictures, and the other seven show a placeholder. Cards can't be earned yet and have no stories.
 
-Version 0.4.0 adds the last 47 mythology questions for Sea 1, so every topic has 10 at Levels 1 to 3. It also adds 40 at Level 4, 10 for each topic, for the hard stops in Sea 2. All their facts have been checked against Wikipedia. None of them will be asked until Milestone 2 adds the map. Sea 2 still needs 10 more for each topic at Levels 2 and 3, which is 80 in all.
+Versions 0.4.0 and 0.5.0 add all the questions for Seas 1 and 2. Every mythology topic now has 10 at Level 1, 20 at Level 2, 20 at Level 3 and 10 at Level 4. Their facts have been checked against Wikipedia. Everything above Level 1 waits until Milestone 2 adds the map.
 
 ## Next step
 
@@ -26,7 +26,7 @@ Messages about sync, such as being signed out, only show in Settings. Before swi
 
 ## Waiting on a parent
 
-- Reading the new questions, then merging the pull request for version 0.4.0
+- Reading the new questions, then merging the pull request for version 0.5.0
 - Pictures for Poseidon, Hades, Hermes, the Hydra, Theseus, Ariadne, and Daedalus and Icarus
 - Creating the player's login, for the second release
 
