@@ -16,7 +16,7 @@ Sync is switched off in `js/online-config.js`. Leave it off until the `odyssey` 
 
 Version 0.3.0 adds a Cards tab with the 12 Sea of Crete cards. Zeus, Hera, Athena, Cerberus and the Minotaur have pictures, and the other seven show a placeholder. Cards can't be earned yet and have no stories.
 
-Version 0.4.0 adds the last 47 mythology questions for Sea 1, so every topic has 10 at Levels 1 to 3. Their facts have been checked against Wikipedia. The new ones are at Levels 2 and 3, so they won't be asked until Milestone 2 adds the map.
+Version 0.4.0 adds the last 47 mythology questions for Sea 1, so every topic has 10 at Levels 1 to 3. It also adds 40 at Level 4, 10 for each topic, for the hard stops in Sea 2. All their facts have been checked against Wikipedia. None of them will be asked until Milestone 2 adds the map. Sea 2 still needs 10 more for each topic at Levels 2 and 3, which is 80 in all.
 
 ## Next step
 

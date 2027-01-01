@@ -1,0 +1,168 @@
+[
+  {
+    "id": "monsters-l4-001",
+    "subject": "monsters",
+    "topic": "echidna",
+    "level": 4,
+    "question": "Cerberus and the Hydra had the same mother, who was half woman and half snake. Who was she?",
+    "options": [
+      "Medusa",
+      "Charybdis",
+      "Arachne",
+      "Echidna"
+    ],
+    "answer": "Echidna",
+    "explanation": "She was the mother of many famous monsters, including the Chimera. There is an Australian animal with the same name.",
+    "say": "Echidna: ih-KID-nuh",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-002",
+    "subject": "monsters",
+    "topic": "hundred-handers",
+    "level": 4,
+    "question": "Three giants called the Hundred-Handers had a hundred arms each. How many heads did each one have?",
+    "options": [
+      "One",
+      "Ten",
+      "Fifty",
+      "A thousand"
+    ],
+    "answer": "Fifty",
+    "explanation": "They fought on the side of Zeus in his war against the Titans.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-003",
+    "subject": "monsters",
+    "topic": "geryon",
+    "level": 4,
+    "question": "Heracles had to take the cattle of a giant called Geryon. In the best-known story, what was strange about Geryon?",
+    "options": [
+      "He had no head",
+      "He was made of stone",
+      "He had a fish tail",
+      "He had three bodies"
+    ],
+    "answer": "He had three bodies",
+    "explanation": "Geryon lived on an island far away in the west, near the place where the Sun sets.",
+    "say": "Geryon: JEER-ee-un",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-004",
+    "subject": "monsters",
+    "topic": "orthrus",
+    "level": 4,
+    "question": "Cerberus had a brother called Orthrus, who was a guard dog too. How many heads did Orthrus have?",
+    "options": [
+      "Four",
+      "Seven",
+      "Two",
+      "Twelve"
+    ],
+    "answer": "Two",
+    "explanation": "Orthrus guarded a herd of cattle. He is sometimes shown with a snake for a tail. Heracles met both of the brothers on his labours.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-005",
+    "subject": "monsters",
+    "topic": "teumessian-fox",
+    "level": 4,
+    "question": "One magic fox could never be caught. One magic dog always caught what it chased. What did Zeus do when the dog chased the fox?",
+    "options": [
+      "He turned them both to stone",
+      "He made them both fall asleep",
+      "He sent them to opposite islands",
+      "He gave them both wings"
+    ],
+    "answer": "He turned them both to stone",
+    "explanation": "It was a puzzle with no answer, so Zeus stopped the chase for ever. Some say he put them in the sky as stars.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-006",
+    "subject": "monsters",
+    "topic": "python",
+    "level": 4,
+    "question": "Which giant snake did Apollo beat at Delphi?",
+    "options": [
+      "Ladon",
+      "Python",
+      "Typhon",
+      "Scylla"
+    ],
+    "answer": "Python",
+    "explanation": "Afterwards, Delphi became the home of his famous oracle. The snakes we call pythons are named after this one.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-007",
+    "subject": "monsters",
+    "topic": "antaeus",
+    "level": 4,
+    "question": "The giant Antaeus never lost a wrestling match, as long as he was touching what?",
+    "options": [
+      "His helmet",
+      "A tree",
+      "The ground",
+      "His brother"
+    ],
+    "answer": "The ground",
+    "explanation": "His mother was Gaia, the Earth, who kept him strong. Heracles won by lifting him into the air.",
+    "say": "Antaeus: an-TEE-us",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-008",
+    "subject": "monsters",
+    "topic": "graeae",
+    "level": 4,
+    "question": "Three old sisters called the Graeae had to take turns with something. What did they share?",
+    "options": [
+      "One eye and one tooth",
+      "One bed and one pillow",
+      "One shoe and one hat",
+      "One cup and one spoon"
+    ],
+    "answer": "One eye and one tooth",
+    "explanation": "Perseus grabbed the eye as they passed it along. He only gave it back when they helped him on his quest.",
+    "say": "Graeae: GREE-ee",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-009",
+    "subject": "monsters",
+    "topic": "satyrs",
+    "level": 4,
+    "question": "Satyrs were wild men of the woods with the ears and tail of an animal. Which god did they follow?",
+    "options": [
+      "Ares",
+      "Dionysus",
+      "Hades",
+      "Hephaestus"
+    ],
+    "answer": "Dionysus",
+    "explanation": "Satyrs loved music, dancing and wine. In later pictures, they have legs like a goat.",
+    "say": "Satyr: SAT-er",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l4-010",
+    "subject": "monsters",
+    "topic": "calydonian-boar",
+    "level": 4,
+    "question": "Which goddess sent a giant boar to Calydon because its king forgot to honour her?",
+    "options": [
+      "Hestia",
+      "Aphrodite",
+      "Persephone",
+      "Artemis"
+    ],
+    "answer": "Artemis",
+    "explanation": "A boar is a wild pig. Many heroes came to hunt it, and Atalanta was the first to hit it with an arrow.",
+    "say": "Calydon: KAL-ih-don",
+    "checkBy": null
+  }
+]

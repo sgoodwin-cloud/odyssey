@@ -1,0 +1,168 @@
+[
+  {
+    "id": "heroes-l4-001",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 4,
+    "question": "How did Odysseus and his men get out of the Cyclops's cave?",
+    "options": [
+      "They dug a tunnel with spoons",
+      "They dressed up as shepherds",
+      "They clung on under his sheep",
+      "They climbed up the chimney"
+    ],
+    "answer": "They clung on under his sheep",
+    "explanation": "The Cyclops could no longer see, so he felt the sheep's backs as they went past. He never thought to check underneath.",
+    "say": "Cyclops: SY-klops",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-002",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 4,
+    "question": "King Aeolus gave Odysseus a bag to help him sail home. What was inside it?",
+    "options": [
+      "A star map",
+      "Magic bread",
+      "A sea monster",
+      "The winds"
+    ],
+    "answer": "The winds",
+    "explanation": "His crew opened the bag when they were nearly home, and the ship was blown far off course.",
+    "say": "Aeolus: EE-uh-luss",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-003",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 4,
+    "question": "Penelope set a contest using the great bow of Odysseus. What did the arrow have to go through?",
+    "options": [
+      "Twelve axes",
+      "Six shields",
+      "A golden ring",
+      "An apple on a post"
+    ],
+    "answer": "Twelve axes",
+    "explanation": "Nobody else could even bend the bow to put its string on. Odysseus was in disguise, and he did it easily.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-004",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 4,
+    "question": "Two huge rocks smashed together whenever a ship sailed between them. What did Jason send through first?",
+    "options": [
+      "A small boat",
+      "A dove",
+      "A dolphin",
+      "A barrel"
+    ],
+    "answer": "A dove",
+    "explanation": "The dove lost only its tail feathers, so the crew knew how fast to row. The Argo lost just a bit of its stern.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-005",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 4,
+    "question": "How did the crew of the Argo get safely past the Sirens?",
+    "options": [
+      "They sailed by while it was dark",
+      "Orpheus drowned out their song",
+      "Medea put the Sirens to sleep",
+      "They wore thick woolly hats"
+    ],
+    "answer": "Orpheus drowned out their song",
+    "explanation": "Orpheus was the best musician in the world, and he was one of Jason's crew.",
+    "say": "Orpheus: OR-fee-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-006",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 4,
+    "question": "Atlas went to fetch some golden apples for Heracles. What did Heracles have to do while he was gone?",
+    "options": [
+      "Feed a dragon",
+      "Guard a gate",
+      "Row a boat",
+      "Hold up the sky"
+    ],
+    "answer": "Hold up the sky",
+    "explanation": "Atlas didn't want to take the sky back. Heracles asked him to hold it for a moment, then walked off with the apples.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-007",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 4,
+    "question": "King Eurystheus gave Heracles his labours. Where did the king hide when Heracles brought back a scary beast?",
+    "options": [
+      "Under his bed",
+      "Up a tree",
+      "In a big jar",
+      "Behind a curtain"
+    ],
+    "answer": "In a big jar",
+    "explanation": "He was so frightened that he sent a messenger to talk to Heracles instead.",
+    "say": "Eurystheus: yoo-RISS-thee-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-008",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 4,
+    "question": "Odysseus came home after twenty years, disguised as a beggar. Who knew him straight away?",
+    "options": [
+      "His old dog",
+      "His wife",
+      "His cook",
+      "His best friend"
+    ],
+    "answer": "His old dog",
+    "explanation": "The dog was called Argos. He was too old to get up, but he wagged his tail.",
+    "say": "Argos: AR-guss",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-009",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 4,
+    "question": "Achilles stopped fighting at Troy. Which friend went into battle wearing Achilles' armour?",
+    "options": [
+      "Hector",
+      "Paris",
+      "Agamemnon",
+      "Patroclus"
+    ],
+    "answer": "Patroclus",
+    "explanation": "He wanted the Trojans to think that Achilles was back. It worked at first, but he was killed by Hector.",
+    "say": "Patroclus: puh-TROH-kluss",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l4-010",
+    "subject": "heroes",
+    "topic": "perseus",
+    "level": 4,
+    "question": "When Perseus was a baby, he and his mother were put out to sea. What were they in?",
+    "options": [
+      "A wooden chest",
+      "A giant shell",
+      "A clay pot",
+      "A basket of reeds"
+    ],
+    "answer": "A wooden chest",
+    "explanation": "His grandfather had been told that Perseus would be the end of him one day. A kind fisherman found them both alive.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "tales-l4-001",
+    "subject": "tales",
+    "topic": "castor-and-pollux",
+    "level": 4,
+    "question": "The twin brothers Castor and Pollux became a group of stars. What is it called?",
+    "options": [
+      "Orion",
+      "Leo",
+      "Gemini",
+      "Pegasus"
+    ],
+    "answer": "Gemini",
+    "explanation": "Gemini means 'twins' in Latin. Helen of Troy was their sister.",
+    "say": "Gemini: JEM-in-eye",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-002",
+    "subject": "tales",
+    "topic": "callisto",
+    "level": 4,
+    "question": "Callisto was turned into an animal, and then into a group of stars. Which animal was it?",
+    "options": [
+      "A swan",
+      "A bear",
+      "A lion",
+      "A fish"
+    ],
+    "answer": "A bear",
+    "explanation": "The stars are called Ursa Major, which means 'Great Bear'. The Plough is part of it.",
+    "say": "Callisto: kuh-LISS-toh",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-003",
+    "subject": "tales",
+    "topic": "deucalion",
+    "level": 4,
+    "question": "Deucalion and Pyrrha were left alone after a great flood. What did they throw over their shoulders to make new people?",
+    "options": [
+      "Seeds",
+      "Stones",
+      "Shells",
+      "Feathers"
+    ],
+    "answer": "Stones",
+    "explanation": "They were told to throw their mother's bones. They worked out that it meant rocks, the bones of Mother Earth.",
+    "say": "Deucalion: dyoo-KAY-lee-un",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-004",
+    "subject": "tales",
+    "topic": "damocles",
+    "level": 4,
+    "question": "Damocles swapped places with a king for a day. What did he see hanging over his head?",
+    "options": [
+      "A heavy bell",
+      "A hungry bat",
+      "A sword",
+      "A burning lamp"
+    ],
+    "answer": "A sword",
+    "explanation": "It hung by one hair from a horse's tail. The king wanted to show him that being powerful can be frightening.",
+    "say": "Damocles: DAM-uh-kleez",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-005",
+    "subject": "tales",
+    "topic": "gordian-knot",
+    "level": 4,
+    "question": "Nobody could untie the Gordian knot. In the best-known story, what did Alexander the Great do?",
+    "options": [
+      "He cut it with his sword",
+      "He burned it with a torch",
+      "He soaked it in the sea",
+      "He asked a sailor to help"
+    ],
+    "answer": "He cut it with his sword",
+    "explanation": "People said that whoever undid it would rule Asia. 'Cutting the Gordian knot' now means solving a hard problem in a bold way.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-006",
+    "subject": "tales",
+    "topic": "lethe",
+    "level": 4,
+    "question": "What happened to anyone who drank from the river Lethe in the Underworld?",
+    "options": [
+      "They turned into a fish",
+      "They told only the truth",
+      "They fell in love",
+      "They forgot everything"
+    ],
+    "answer": "They forgot everything",
+    "explanation": "Lethe was the river of forgetting. In some stories, people drank from it before they were born again.",
+    "say": "Lethe: LEE-thee",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-007",
+    "subject": "tales",
+    "topic": "elysium",
+    "level": 4,
+    "question": "Which part of the Underworld was a happy place where heroes could go?",
+    "options": [
+      "Tartarus",
+      "The Elysian Fields",
+      "The River Styx",
+      "The Asphodel Fields"
+    ],
+    "answer": "The Elysian Fields",
+    "explanation": "The famous street in Paris, the Champs-Élysées, is named after it.",
+    "say": "Elysian: ih-LIZ-ee-un",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-008",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 4,
+    "question": "In Aesop's story, a fox couldn't reach some grapes. What did he say about them?",
+    "options": [
+      "They belonged to the crow",
+      "They were made of glass",
+      "They would fall down soon",
+      "They were sour anyway"
+    ],
+    "answer": "They were sour anyway",
+    "explanation": "We still say 'sour grapes' when someone pretends not to want a thing they can't have.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-009",
+    "subject": "tales",
+    "topic": "alcyone",
+    "level": 4,
+    "question": "The gods felt sorry for Alcyone when her husband was lost at sea. In the best-known story, what did they turn the couple into?",
+    "options": [
+      "Dolphins",
+      "Sea breezes",
+      "Kingfishers",
+      "Lighthouses"
+    ],
+    "answer": "Kingfishers",
+    "explanation": "Another name for these birds is 'halcyon'. People still call a calm and happy time 'halcyon days'.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l4-010",
+    "subject": "tales",
+    "topic": "apple-of-discord",
+    "level": 4,
+    "question": "Eris threw a golden apple into a wedding party to cause trouble. In the best-known story, what did it say on it?",
+    "options": [
+      "For the fairest",
+      "Do not eat",
+      "Open me",
+      "For the bravest"
+    ],
+    "answer": "For the fairest",
+    "explanation": "Fairest means most beautiful. Hera, Athena and Aphrodite all wanted it, and the argument led to the Trojan War.",
+    "checkBy": null
+  }
+]
