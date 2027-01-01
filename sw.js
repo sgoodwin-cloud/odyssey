@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // Raise VERSION here and in js/version.js on every release.
-const VERSION = '0.2.0';
+const VERSION = '0.3.0';
 
 // Other apps can share this web address, so only touch caches with this prefix.
 const PREFIX = 'odyssey-';
@@ -9,6 +9,11 @@ const CACHE = PREFIX + VERSION;
 const FILES = [
   'index.html',
   'manifest.webmanifest',
+  'cards/athena.webp',
+  'cards/cerberus.webp',
+  'cards/hera.webp',
+  'cards/minotaur.webp',
+  'cards/zeus.webp',
   'css/app.css',
   'css/theme.css',
   'icons/apple-touch-icon.png',
@@ -19,6 +24,7 @@ const FILES = [
   'js/app.js',
   'js/backup.js',
   'js/captain.js',
+  'js/cards.js',
   'js/element.js',
   'js/engine/answers.js',
   'js/engine/backup.js',
@@ -39,6 +45,7 @@ const FILES = [
   'js/stop.js',
   'js/sync.js',
   'js/tabs.js',
+  'js/theme/cards.js',
   'js/theme/greek.js',
   'js/topics.js',
   'js/update.js',

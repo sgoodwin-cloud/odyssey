@@ -13,7 +13,7 @@ function tinyApp(t) {
     '-c', 'user.name=Test', '-c', 'user.email=test@example.com', ...args], { cwd: root, stdio: 'pipe' });
   const write = (file, text) => writeFileSync(join(root, file), text);
   const release = (version, ids) => {
-    for (const folder of ['css', 'js', 'icons', 'packs', 'tools']) mkdirSync(join(root, folder), { recursive: true });
+    for (const folder of ['cards', 'css', 'js', 'icons', 'packs', 'tools']) mkdirSync(join(root, folder), { recursive: true });
     cpSync(new URL('../tools/check-release.mjs', import.meta.url), join(root, 'tools/check-release.mjs'));
     write('index.html', '');
     write('manifest.webmanifest', '{}');

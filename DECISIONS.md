@@ -28,6 +28,8 @@ When a decision would help other apps, add an indented line under the table: `- 
 | 30 Dec 2026 | Space stops leave the main run until Urania's Isle. Their Hydra heads come back in the den | Mythology now has enough questions, and space was only standing in |
 | 30 Dec 2026 | Backups, signing in and updates move to a Settings tab | The player's screen only shows things to play |
 | 30 Dec 2026 | How to say a name shows after answering, not before | It could give the answer away |
+| 1 Jan 2027 | Card art is black figures with fine cream lines, not plain silhouettes | The first five pictures look this way and work well as a set |
+| 1 Jan 2027 | A Cards tab shows every card before any can be earned, with placeholders for missing pictures | The art can be seen in the game now. Earning cards still comes in Milestone 2 |
 
 ## Inherited lessons
 
