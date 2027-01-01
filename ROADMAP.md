@@ -38,7 +38,7 @@ Until Milestone 2 there is no map, so stops are a set run through the four topic
 - [ ] The Minotaur
 - [ ] Patron god
 - [ ] The first 12 myth cards, the collection book and the family tree (started early: a Cards tab with five pictures)
-- [ ] Write the 120 questions for Sea 2 (the 40 at Level 4 are done, leaving 40 each at Levels 2 and 3)
+- [x] Write the 120 questions for Sea 2
 
 **Done when:** the first sea can be played from harbour to Minotaur on a phone, a tablet and a computer.
 

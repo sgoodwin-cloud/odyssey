@@ -160,5 +160,170 @@
     "answer": "An olive tree",
     "explanation": "Poseidon made a spring, but its water was salty. The olive tree gave the people food, oil and wood.",
     "checkBy": null
+  },
+  {
+    "id": "gods-l2-011",
+    "subject": "gods",
+    "topic": "hera",
+    "level": 2,
+    "question": "Hera was the queen of the gods. What was she the goddess of?",
+    "options": [
+      "Music",
+      "Hunting",
+      "Sleep",
+      "Marriage"
+    ],
+    "answer": "Marriage",
+    "explanation": "Hera was married to Zeus. She looked after wives, mothers and families.",
+    "say": "Hera: HEER-uh",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-012",
+    "subject": "gods",
+    "topic": "zeus",
+    "level": 2,
+    "question": "Which bird was a symbol of Zeus?",
+    "options": [
+      "Swan",
+      "Eagle",
+      "Peacock",
+      "Crow"
+    ],
+    "answer": "Eagle",
+    "explanation": "The eagle is a strong bird that rules the sky, just like Zeus. His other famous symbol is the thunderbolt.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-013",
+    "subject": "gods",
+    "topic": "aphrodite",
+    "level": 2,
+    "question": "In the best-known story, where did Aphrodite first appear from?",
+    "options": [
+      "The foam of the sea",
+      "The top of a volcano",
+      "A field of roses",
+      "A hollow oak tree"
+    ],
+    "answer": "The foam of the sea",
+    "explanation": "The island of Cyprus said that it was her birthplace. Paintings often show her standing on a giant seashell.",
+    "say": "Aphrodite: aff-ruh-DIE-tee",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-014",
+    "subject": "gods",
+    "topic": "hermes",
+    "level": 2,
+    "question": "Which god looked after travellers, but also thieves?",
+    "options": [
+      "Hades",
+      "Ares",
+      "Hermes",
+      "Apollo"
+    ],
+    "answer": "Hermes",
+    "explanation": "He was quick, clever and fond of tricks. He also guided people to the Underworld when they died.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-015",
+    "subject": "gods",
+    "topic": "poseidon",
+    "level": 2,
+    "question": "Besides the sea, what else did people say Poseidon could cause?",
+    "options": [
+      "Rainbows",
+      "Earthquakes",
+      "Dreams",
+      "Snowstorms"
+    ],
+    "answer": "Earthquakes",
+    "explanation": "One of his nicknames was 'Earth Shaker'. He was the god of horses too.",
+    "say": "Poseidon: puh-SY-dun",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-016",
+    "subject": "gods",
+    "topic": "persephone",
+    "level": 2,
+    "question": "Who was the queen of the Underworld?",
+    "options": [
+      "Hera",
+      "Athena",
+      "Persephone",
+      "Iris"
+    ],
+    "answer": "Persephone",
+    "explanation": "She was also the goddess of spring, and lived in the world above for part of each year.",
+    "say": "Persephone: per-SEFF-uh-nee",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-017",
+    "subject": "gods",
+    "topic": "roman-names",
+    "level": 2,
+    "question": "What did the Romans call Zeus?",
+    "options": [
+      "Mars",
+      "Saturn",
+      "Mercury",
+      "Jupiter"
+    ],
+    "answer": "Jupiter",
+    "explanation": "The biggest planet in the solar system has the same name. The Romans told many of the Greek myths using their own names for the gods.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-018",
+    "subject": "gods",
+    "topic": "roman-names",
+    "level": 2,
+    "question": "Which planet has the Roman name for Poseidon?",
+    "options": [
+      "Neptune",
+      "Venus",
+      "Mars",
+      "Saturn"
+    ],
+    "answer": "Neptune",
+    "explanation": "Neptune was the Roman god of the sea. The planet looks blue, so the name suits it well.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-019",
+    "subject": "gods",
+    "topic": "olympic-games",
+    "level": 2,
+    "question": "The ancient Greeks held the first Olympic Games in honour of which god?",
+    "options": [
+      "Apollo",
+      "Zeus",
+      "Hermes",
+      "Dionysus"
+    ],
+    "answer": "Zeus",
+    "explanation": "The games took place at Olympia every four years. Winners were given a crown of olive leaves.",
+    "checkBy": null
+  },
+  {
+    "id": "gods-l2-020",
+    "subject": "gods",
+    "topic": "artemis",
+    "level": 2,
+    "question": "Which animal was special to the goddess Artemis?",
+    "options": [
+      "Deer",
+      "Cow",
+      "Lion",
+      "Dolphin"
+    ],
+    "answer": "Deer",
+    "explanation": "King Agamemnon once shot one of her deer. Artemis was so angry that she stopped the wind, so his ships were stuck.",
+    "say": "Artemis: AR-tuh-miss",
+    "checkBy": null
   }
 ]

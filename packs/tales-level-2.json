@@ -160,5 +160,173 @@
     "explanation": "The lion had let the mouse go earlier on. The story shows that being kind is never wasted.",
     "say": "Aesop: EE-sop",
     "checkBy": null
+  },
+  {
+    "id": "tales-l2-011",
+    "subject": "tales",
+    "topic": "pandora",
+    "level": 2,
+    "question": "What was left inside Pandora's jar after everything else had flown out?",
+    "options": [
+      "Hope",
+      "Love",
+      "Gold",
+      "Sleep"
+    ],
+    "answer": "Hope",
+    "explanation": "People still say 'opening Pandora's box' when someone starts a lot of trouble by accident.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-012",
+    "subject": "tales",
+    "topic": "midas",
+    "level": 2,
+    "question": "How did King Midas get rid of his golden touch?",
+    "options": [
+      "He wore thick gloves",
+      "He washed in a river",
+      "He ate a magic apple",
+      "He slept for a week"
+    ],
+    "answer": "He washed in a river",
+    "explanation": "The story says this is why there was gold in the sand of the river Pactolus.",
+    "say": "Midas: MY-dus",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-013",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 2,
+    "question": "In Aesop's story, a fox wanted a crow's cheese. How did he make the crow drop it?",
+    "options": [
+      "He shook the tree",
+      "He told her a joke",
+      "He asked her to sing",
+      "He barked at her"
+    ],
+    "answer": "He asked her to sing",
+    "explanation": "He said how lovely she was, so she opened her beak to show off her voice. Watch out for people who flatter you.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-014",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 2,
+    "question": "In Aesop's story, what did the grasshopper do all summer while the ant was storing food?",
+    "options": [
+      "Slept",
+      "Swam",
+      "Cooked",
+      "Sang"
+    ],
+    "answer": "Sang",
+    "explanation": "When winter came, the grasshopper had nothing to eat. The story is about planning ahead.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-015",
+    "subject": "tales",
+    "topic": "persephone",
+    "level": 2,
+    "question": "Who carried Persephone off to live in the Underworld?",
+    "options": [
+      "Hades",
+      "Hermes",
+      "Ares",
+      "Cerberus"
+    ],
+    "answer": "Hades",
+    "explanation": "Her mother Demeter searched everywhere for her, and nothing would grow while she was sad.",
+    "say": "Persephone: per-SEFF-uh-nee",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-016",
+    "subject": "tales",
+    "topic": "icarus",
+    "level": 2,
+    "question": "Why did Daedalus make wings for himself and his son Icarus?",
+    "options": [
+      "To win a race",
+      "To visit the Moon",
+      "To hunt for eagles",
+      "To escape from Crete"
+    ],
+    "answer": "To escape from Crete",
+    "explanation": "King Minos would not let them leave, and he controlled the ships. So Daedalus decided to go by air.",
+    "say": "Daedalus: DEE-duh-luss",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-017",
+    "subject": "tales",
+    "topic": "milky-way",
+    "level": 2,
+    "question": "What did the Greeks say the Milky Way in the night sky was made of?",
+    "options": [
+      "Broken glass",
+      "Spilled milk",
+      "White feathers",
+      "Melted snow"
+    ],
+    "answer": "Spilled milk",
+    "explanation": "In the story, the milk came from the goddess Hera while she was feeding baby Heracles. It is really made of billions of stars.",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-018",
+    "subject": "tales",
+    "topic": "pleiades",
+    "level": 2,
+    "question": "The Pleiades are a group of stars named after some sisters. How many sisters were there?",
+    "options": [
+      "Three",
+      "Nine",
+      "Seven",
+      "Twelve"
+    ],
+    "answer": "Seven",
+    "explanation": "They were the daughters of Atlas. The stars are also called the 'Seven Sisters'.",
+    "say": "Pleiades: PLY-uh-deez",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-019",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 2,
+    "question": "In Aesop's story, the country mouse went to stay with the town mouse. Why did he go home again?",
+    "options": [
+      "The food was too plain",
+      "The beds were too soft",
+      "The town mouse was rude",
+      "The town was too dangerous"
+    ],
+    "answer": "The town was too dangerous",
+    "explanation": "The food was delicious, but they kept having to run away. He liked eating simple food in peace.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-020",
+    "subject": "tales",
+    "topic": "europa",
+    "level": 2,
+    "question": "Zeus turned into an animal and carried Princess Europa across the sea. Which animal was it?",
+    "options": [
+      "A bull",
+      "A swan",
+      "A lion",
+      "A turtle"
+    ],
+    "answer": "A bull",
+    "explanation": "He took her to the island of Crete. The continent of Europe has the same name as her.",
+    "say": "Europa: yoo-ROH-puh",
+    "checkBy": null
   }
 ]

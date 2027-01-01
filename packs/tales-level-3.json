@@ -162,5 +162,174 @@
     "explanation": "He asked to sing one last song before he jumped. In the story, dolphins came to listen to his music.",
     "say": "Arion: uh-RY-un",
     "checkBy": null
+  },
+  {
+    "id": "tales-l3-011",
+    "subject": "tales",
+    "topic": "io",
+    "level": 3,
+    "question": "Zeus wanted to hide Io from his wife Hera. In the best-known story, what did he turn her into?",
+    "options": [
+      "A mouse",
+      "A cow",
+      "A cloud",
+      "A rose"
+    ],
+    "answer": "A cow",
+    "explanation": "Hera wasn't fooled. She sent the giant Argus to keep watch over Io with his many eyes.",
+    "say": "Io: EYE-oh",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-012",
+    "subject": "tales",
+    "topic": "leto",
+    "level": 3,
+    "question": "The goddess Leto was thirsty, but some villagers stirred up mud so she could not drink. What did she turn them into?",
+    "options": [
+      "Snails",
+      "Ducks",
+      "Frogs",
+      "Worms"
+    ],
+    "answer": "Frogs",
+    "explanation": "They had to live in the muddy water for ever. The Greeks believed you should always be kind to strangers.",
+    "say": "Leto: LEE-toh",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-013",
+    "subject": "tales",
+    "topic": "psyche",
+    "level": 3,
+    "question": "Psyche was told to sort a huge heap of mixed-up seeds in one night. Who helped her?",
+    "options": [
+      "Bees",
+      "Robins",
+      "Hedgehogs",
+      "Ants"
+    ],
+    "answer": "Ants",
+    "explanation": "It was a test set by the goddess of love. Psyche passed all her tests and married Eros.",
+    "say": "Psyche: SY-kee",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-014",
+    "subject": "tales",
+    "topic": "hyacinthus",
+    "level": 3,
+    "question": "Apollo's friend Hyacinthus died in an accident. What did Apollo make to remember him?",
+    "options": [
+      "A flower",
+      "A statue",
+      "A star",
+      "A fountain"
+    ],
+    "answer": "A flower",
+    "explanation": "They had been throwing a discus, and it bounced back and hit him. We still have a flower called the hyacinth.",
+    "say": "Hyacinthus: hy-uh-SIN-thuss",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-015",
+    "subject": "tales",
+    "topic": "danaids",
+    "level": 3,
+    "question": "In the Underworld, the Danaids had to fill a big jar with water. Why could they never finish?",
+    "options": [
+      "The river was dry",
+      "The water was frozen",
+      "The jar was leaking",
+      "The jar kept growing"
+    ],
+    "answer": "The jar was leaking",
+    "explanation": "They had done something terrible, and this was their punishment. They had to keep fetching water for ever.",
+    "say": "Danaids: duh-NAY-idz",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-016",
+    "subject": "tales",
+    "topic": "actaeon",
+    "level": 3,
+    "question": "A hunter called Actaeon made the goddess Artemis angry. What did she turn him into?",
+    "options": [
+      "A hare",
+      "A stag",
+      "A tree",
+      "An owl"
+    ],
+    "answer": "A stag",
+    "explanation": "A stag is a male deer. Even his own hunting dogs didn't know who he was.",
+    "say": "Actaeon: ak-TEE-un",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-017",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 3,
+    "question": "In Aesop's story, the North Wind and the Sun had a contest. What did they try to make a traveller do?",
+    "options": [
+      "Sit under a tree",
+      "Sing a song",
+      "Drop his bag",
+      "Take off his cloak"
+    ],
+    "answer": "Take off his cloak",
+    "explanation": "The wind blew hard, but the man held on tightly. The Sun won by being warm and gentle.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-018",
+    "subject": "tales",
+    "topic": "phrixus",
+    "level": 3,
+    "question": "Phrixus and his sister Helle were in danger. What came to carry them away?",
+    "options": [
+      "A giant white swan",
+      "A flying golden ram",
+      "A ship with no sailors",
+      "A chariot pulled by lions"
+    ],
+    "answer": "A flying golden ram",
+    "explanation": "Helle fell into the sea on the way. The ram's woolly coat became the famous Golden Fleece.",
+    "say": "Phrixus: FRIK-suss",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-019",
+    "subject": "tales",
+    "topic": "syrinx",
+    "level": 3,
+    "question": "The nymph Syrinx was running away from the god Pan. What was she turned into?",
+    "options": [
+      "A flock of birds",
+      "A patch of mist",
+      "Reeds by a river",
+      "A smooth white stone"
+    ],
+    "answer": "Reeds by a river",
+    "explanation": "Pan cut some of the reeds and made them into the first set of pan pipes.",
+    "say": "Syrinx: SIRR-inks",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l3-020",
+    "subject": "tales",
+    "topic": "raven",
+    "level": 3,
+    "question": "One bird used to be white, until it brought Apollo bad news. Which bird did he turn black?",
+    "options": [
+      "The raven",
+      "The swan",
+      "The penguin",
+      "The blackbird"
+    ],
+    "answer": "The raven",
+    "explanation": "The story was the Greeks' way of explaining the bird's colour. The raven is also a group of stars called Corvus.",
+    "checkBy": null
   }
 ]
