@@ -286,16 +286,16 @@
     "subject": "heroes",
     "topic": "theseus",
     "level": 3,
-    "question": "A nasty robber called Procrustes forced travellers to fit something exactly. What was it?",
+    "question": "Athens had to send fourteen young people to the Minotaur. In the best-known story, why was Theseus one of them?",
     "options": [
-      "A boat",
-      "A chair",
-      "A cupboard",
-      "A bed"
+      "He lost a bet",
+      "He got on the wrong ship",
+      "He was being punished",
+      "He offered to go"
     ],
-    "answer": "A bed",
-    "explanation": "If they were too short, he stretched them. Theseus put a stop to him on his way to Athens.",
-    "say": "Procrustes: proh-KRUSS-teez",
+    "answer": "He offered to go",
+    "explanation": "He wanted to stop the Minotaur, so that nobody else would have to be sent. Seven girls and seven boys had to go each time.",
+    "say": "Theseus: THEE-see-us",
     "checkBy": null
   },
   {
