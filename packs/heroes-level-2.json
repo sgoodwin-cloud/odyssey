@@ -30,5 +30,138 @@
     "answer": "Argo",
     "explanation": "Jason's crew were called the Argonauts after the ship.",
     "checkBy": null
+  },
+  {
+    "id": "heroes-l2-003",
+    "subject": "heroes",
+    "topic": "perseus",
+    "level": 2,
+    "question": "Which princess did Perseus rescue from a sea monster?",
+    "options": [
+      "Medea",
+      "Andromeda",
+      "Penelope",
+      "Helen"
+    ],
+    "answer": "Andromeda",
+    "explanation": "She had been chained to a rock by the sea. Perseus married her, and a group of stars is named after her.",
+    "say": "Andromeda: an-DROM-i-duh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-004",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 2,
+    "question": "Heracles had to clean out the filthy Augean stables in one day. How did he do it?",
+    "options": [
+      "He asked a hundred friends to help",
+      "He let hungry goats eat all the mess",
+      "He blew the dirt away with a storm",
+      "He made two rivers flow through them"
+    ],
+    "answer": "He made two rivers flow through them",
+    "explanation": "Three thousand cattle lived there, and nobody had cleaned up for thirty years.",
+    "say": "Augean: aw-JEE-un",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-005",
+    "subject": "heroes",
+    "topic": "theseus",
+    "level": 2,
+    "question": "Theseus promised to change the sails on his ship if he beat the Minotaur. In the best-known story, which colour should they have been?",
+    "options": [
+      "Gold",
+      "Green",
+      "White",
+      "Blue"
+    ],
+    "answer": "White",
+    "explanation": "He forgot and left the black sails up, so his father Aegeus thought he had died. The Aegean Sea is named after Aegeus.",
+    "say": "Aegeus: EE-jee-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-006",
+    "subject": "heroes",
+    "topic": "trojan-war",
+    "level": 2,
+    "question": "Which clever Greek came up with the idea of the wooden horse at Troy?",
+    "options": [
+      "Odysseus",
+      "Achilles",
+      "Ajax",
+      "Menelaus"
+    ],
+    "answer": "Odysseus",
+    "explanation": "The Greeks had been trying to get into Troy for ten years. He hid inside the horse with the other soldiers.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-007",
+    "subject": "heroes",
+    "topic": "odysseus",
+    "level": 2,
+    "question": "How did Odysseus stay safe while he listened to the Sirens' song?",
+    "options": [
+      "He hid below the deck",
+      "He swam under the water",
+      "He sang a louder song",
+      "He was tied to the mast"
+    ],
+    "answer": "He was tied to the mast",
+    "explanation": "He told his crew to keep him tied up, even if he begged them to let him go.",
+    "say": "Odysseus: uh-DISS-ee-us",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-008",
+    "subject": "heroes",
+    "topic": "jason",
+    "level": 2,
+    "question": "King Pelias was warned to watch out for a man with something missing. What was Jason missing when he arrived?",
+    "options": [
+      "One sandal",
+      "One glove",
+      "One tooth",
+      "One ear"
+    ],
+    "answer": "One sandal",
+    "explanation": "Jason lost his sandal while crossing a river. The worried king sent him far away to find the Golden Fleece.",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-009",
+    "subject": "heroes",
+    "topic": "atalanta",
+    "level": 2,
+    "question": "Atalanta was left in the wild as a baby. Which animal looked after her?",
+    "options": [
+      "A wolf",
+      "A goat",
+      "A bear",
+      "A deer"
+    ],
+    "answer": "A bear",
+    "explanation": "Hunters found her later and brought her up. She became one of the best hunters in Greece.",
+    "say": "Atalanta: at-uh-LAN-tuh",
+    "checkBy": null
+  },
+  {
+    "id": "heroes-l2-010",
+    "subject": "heroes",
+    "topic": "heracles",
+    "level": 2,
+    "question": "Heracles spent a whole year chasing a special deer. What was unusual about it?",
+    "options": [
+      "It could talk",
+      "It had golden antlers",
+      "It had three eyes",
+      "It was made of stone"
+    ],
+    "answer": "It had golden antlers",
+    "explanation": "The deer belonged to the goddess Artemis, so Heracles had to catch it without hurting it.",
+    "checkBy": null
   }
 ]

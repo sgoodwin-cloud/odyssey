@@ -32,7 +32,7 @@ Until Milestone 2 there is no map, so stops are a set run through the four topic
 
 ## Milestone 2: The first sea
 
-- [ ] Write the other 47 mythology questions for Sea 1
+- [x] Write the other 47 mythology questions for Sea 1
 - [ ] Map of the Sea of Crete, with eight stops and a choice in each leg
 - [ ] Extra islands for a player short of laurels
 - [ ] The Minotaur

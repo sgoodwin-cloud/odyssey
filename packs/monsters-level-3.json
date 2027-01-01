@@ -30,5 +30,140 @@
     "answer": "Goat",
     "explanation": "The hero Bellerophon defeated the Chimera while riding the winged horse Pegasus.",
     "checkBy": null
+  },
+  {
+    "id": "monsters-l3-003",
+    "subject": "monsters",
+    "topic": "scylla",
+    "level": 3,
+    "question": "Scylla was a sea monster who snatched sailors from passing ships. How many heads did she have?",
+    "options": [
+      "Two",
+      "Three",
+      "Six",
+      "Ten"
+    ],
+    "answer": "Six",
+    "explanation": "Scylla lived in a cave in a cliff. She took six of Odysseus's men as his ship went by.",
+    "say": "Scylla: SIL-uh",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-004",
+    "subject": "monsters",
+    "topic": "stymphalian-birds",
+    "level": 3,
+    "question": "How did Heracles scare the Stymphalian birds out of their marsh?",
+    "options": [
+      "He shook a noisy rattle",
+      "He lit a ring of fires",
+      "He howled like a wolf",
+      "He threw stones in the water"
+    ],
+    "answer": "He shook a noisy rattle",
+    "explanation": "The ground was too soft to walk on, so he couldn't reach their nests. Athena gave him the rattle.",
+    "say": "Stymphalian: stim-FAY-lee-un",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-005",
+    "subject": "monsters",
+    "topic": "typhon",
+    "level": 3,
+    "question": "Zeus fought a huge monster and trapped it under the volcano Mount Etna. What was it called?",
+    "options": [
+      "Python",
+      "Typhon",
+      "Argus",
+      "Geryon"
+    ],
+    "answer": "Typhon",
+    "explanation": "Some Greeks said this was why Mount Etna spits out fire. Zeus won the fight with his thunderbolts.",
+    "say": "Typhon: TIE-fon",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-006",
+    "subject": "monsters",
+    "topic": "sphinx",
+    "level": 3,
+    "question": "The Sphinx asked: 'What has four feet, then two feet, then three feet?' What was the answer?",
+    "options": [
+      "A spider",
+      "A horse",
+      "A table",
+      "A person"
+    ],
+    "answer": "A person",
+    "explanation": "A baby crawls on hands and knees, a grown-up walks on two legs, and an old person may use a stick. Oedipus worked it out.",
+    "say": "Oedipus: EE-dip-us",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-007",
+    "subject": "monsters",
+    "topic": "ladon",
+    "level": 3,
+    "question": "What did the dragon Ladon guard in the garden of the Hesperides?",
+    "options": [
+      "Silver swords",
+      "A magic harp",
+      "Golden apples",
+      "A talking rose"
+    ],
+    "answer": "Golden apples",
+    "explanation": "The Hesperides were nymphs who looked after the garden. Fetching the apples was one of the labours of Heracles.",
+    "say": "Ladon: LAY-dun",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-008",
+    "subject": "monsters",
+    "topic": "centaurs",
+    "level": 3,
+    "question": "Most centaurs were wild, but one was a wise teacher of heroes. What was his name?",
+    "options": [
+      "Nessus",
+      "Triton",
+      "Pan",
+      "Chiron"
+    ],
+    "answer": "Chiron",
+    "explanation": "Chiron taught Achilles and Jason. He was skilled in medicine, music and hunting.",
+    "say": "Chiron: KY-run",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-009",
+    "subject": "monsters",
+    "topic": "dragons-teeth",
+    "level": 3,
+    "question": "Cadmus planted a dragon's teeth in the ground. What grew from them?",
+    "options": [
+      "Armed soldiers",
+      "Baby dragons",
+      "Golden flowers",
+      "Thorny trees"
+    ],
+    "answer": "Armed soldiers",
+    "explanation": "The soldiers started to fight each other. The last five helped Cadmus to build the city of Thebes.",
+    "say": "Cadmus: KAD-muss",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l3-010",
+    "subject": "monsters",
+    "topic": "pegasus",
+    "level": 3,
+    "question": "What was said to appear when the winged horse Pegasus struck the ground with his hoof?",
+    "options": [
+      "A flash of lightning",
+      "A spring of water",
+      "A field of flowers",
+      "A pile of gold"
+    ],
+    "answer": "A spring of water",
+    "explanation": "The most famous spring was on Mount Helicon, home of the Muses. Its name means 'horse spring'.",
+    "checkBy": null
   }
 ]

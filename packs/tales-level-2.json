@@ -126,5 +126,39 @@
     "answer": "Repeat other people's words",
     "explanation": "Hera cursed her so she could only repeat the last words she heard. That's where we get the word 'echo'.",
     "checkBy": null
+  },
+  {
+    "id": "tales-l2-009",
+    "subject": "tales",
+    "topic": "pygmalion",
+    "level": 2,
+    "question": "Pygmalion carved a statue and fell in love with it. What happened next?",
+    "options": [
+      "It crumbled to dust",
+      "It turned to gold",
+      "It came to life",
+      "It flew away"
+    ],
+    "answer": "It came to life",
+    "explanation": "Aphrodite, the goddess of love, granted his wish. When he kissed the statue, it felt warm.",
+    "say": "Pygmalion: pig-MAY-lee-un",
+    "checkBy": null
+  },
+  {
+    "id": "tales-l2-010",
+    "subject": "tales",
+    "topic": "aesop",
+    "level": 2,
+    "question": "In Aesop's story, how did a tiny mouse help a lion who was caught in a net?",
+    "options": [
+      "It chewed through the ropes",
+      "It called the other lions",
+      "It tickled the hunters",
+      "It dug a tunnel under him"
+    ],
+    "answer": "It chewed through the ropes",
+    "explanation": "The lion had let the mouse go earlier on. The story shows that being kind is never wasted.",
+    "say": "Aesop: EE-sop",
+    "checkBy": null
   }
 ]

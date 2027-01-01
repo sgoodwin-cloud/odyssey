@@ -46,5 +46,121 @@
     "answer": "By singing",
     "explanation": "Odysseus had his crew plug their ears with wax.",
     "checkBy": null
+  },
+  {
+    "id": "monsters-l2-004",
+    "subject": "monsters",
+    "topic": "nemean-lion",
+    "level": 2,
+    "question": "No weapon could hurt the Nemean lion. What did Heracles use to beat it in the end?",
+    "options": [
+      "His bare hands",
+      "A magic net",
+      "A burning torch",
+      "A golden spear"
+    ],
+    "answer": "His bare hands",
+    "explanation": "Heracles trapped the lion in its cave and wrestled it. Beating it was the first of his twelve labours.",
+    "say": "Nemean: nim-EE-un",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-005",
+    "subject": "monsters",
+    "topic": "argus",
+    "level": 2,
+    "question": "The giant Argus was a very good watchman because he had lots of what?",
+    "options": [
+      "Ears",
+      "Arms",
+      "Noses",
+      "Eyes"
+    ],
+    "answer": "Eyes",
+    "explanation": "In the best-known story he had a hundred eyes. Some could sleep while the others kept watch.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-006",
+    "subject": "monsters",
+    "topic": "charybdis",
+    "level": 2,
+    "question": "What did the sea monster Charybdis make that could drag ships under the water?",
+    "options": [
+      "A wall of ice",
+      "A thick black fog",
+      "A giant whirlpool",
+      "A net of seaweed"
+    ],
+    "answer": "A giant whirlpool",
+    "explanation": "Three times a day she gulped down a huge amount of sea and then spat it back out.",
+    "say": "Charybdis: kuh-RIB-diss",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-007",
+    "subject": "monsters",
+    "topic": "talos",
+    "level": 2,
+    "question": "Talos guarded the island of Crete. What was he made of?",
+    "options": [
+      "Clay",
+      "Ice",
+      "Wood",
+      "Bronze"
+    ],
+    "answer": "Bronze",
+    "explanation": "Talos ran around the island three times a day and threw huge rocks at strange ships.",
+    "say": "Talos: TAY-loss",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-008",
+    "subject": "monsters",
+    "topic": "harpies",
+    "level": 2,
+    "question": "The Harpies were monsters that were half woman and half what?",
+    "options": [
+      "Fish",
+      "Snake",
+      "Bird",
+      "Horse"
+    ],
+    "answer": "Bird",
+    "explanation": "They kept stealing a blind king's food. Two of Jason's crew, who could fly, chased them away.",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-009",
+    "subject": "monsters",
+    "topic": "gorgons",
+    "level": 2,
+    "question": "Medusa had two sisters who were monsters too. What were the three of them called?",
+    "options": [
+      "The Gorgons",
+      "The Furies",
+      "The Muses",
+      "The Amazons"
+    ],
+    "answer": "The Gorgons",
+    "explanation": "Medusa is the most famous one. Her sisters could live for ever, but she couldn't.",
+    "say": "Gorgons: GOR-gunz",
+    "checkBy": null
+  },
+  {
+    "id": "monsters-l2-010",
+    "subject": "monsters",
+    "topic": "bronze-bulls",
+    "level": 2,
+    "question": "Jason had to plough a field with two magical bulls. What came out of their mouths?",
+    "options": [
+      "Ice",
+      "Fire",
+      "Poison",
+      "Lightning"
+    ],
+    "answer": "Fire",
+    "explanation": "The princess Medea gave Jason a magic potion to rub on his skin, so the flames could not burn him.",
+    "checkBy": null
   }
 ]
